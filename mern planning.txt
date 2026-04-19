@@ -1,0 +1,7378 @@
+   
+
+// MERN
+//ui and ux => html and cs
+//frontend => to integrate api => R
+//backend => to create api => E => M
+
+//block element
+	it always starst from new link
+	it cover whole space
+//inline element
+	it does not starst from new line
+	it takes the space cover by itself
+
+
+jsf
+
+Backend
+  node ( library)
+     express (framework)
+     nest ( framework ) 
+
+Frontend
+  react (library)
+  next    (framework)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 day setup
+	a) install node
+	b) install vs-code, add extension
+        c) install postman
+	d) install mongodb 
+		challanges   if unable to connect then search services then search mongodb then start the mongodb app
+		 if localhost does not work use  dbPort="mongodb://0.0.0.0:27017"; (at code)
+	e) install git
+
+2 day
+	we use .js extension for js file
+	console.log("hello world")
+	
+	how to run js 
+		by using differen folder
+	js is single threaded  synchronous language
+ 	how to comment
+		single line comment
+		multiple line comment
+	data type number string boolean
+        	console.log("nitan")//string
+		console.log(1)//number
+		console.log(true)//boolean
+		add two number console.log(1+2)
+		console.log((1 + 2) * 2);
+		add two string console.log("a"+"b")
+	how to comment js code single or multiple line
+        "1"+2+3+4, 1+2+"3"+4, 1+2+"3"+4+5, 
+	define variable  using let
+	define initilize variable , change variable  and call variable
+	we can not redefine variable
+	you must define variable before calling it
+
+
+	******************we do not use semicolons in js
+        
+
+
+	sum using variable
+	call sum variable in console
+	prove a variable can store any data at different point or line of code (dynamic language)(or loosely typed  language
+		add two number
+		let c=a+b
+		let d=a++
+		let c+==1======> in another part
+
+
+
+	how to define string (either from single quotes or double quotes or backticks ) and show we can not use double quotes inside double quotes and vice versa
+	
+
+
+	
+	operator,comparative operator
+	make a variable a assigned with 1 and same for b and  
+  	use === and !==
+         >, < >= <=
+	&&,||
+	!true  results false and !false result true
+		let a = 1 === 1 || 1 === 3;
+		let b = !a;
+		console.log(b);
+
+false && false => 
+false && true => 
+true && false =>
+true && true=>
+
+	what is javascript
+	shortcuts
+		ctr+shift+i
+		ctr+/
+		alt +shift+ down(up)
+		ctr+~ 
+		ctr+x
+		ctr+z
+		ctr+y
+		ctr++ , ctr+ -
+		ctr+b
+		write simultaneously at different line
+		f2 for remname file and (to acheive replace all )
+
+		
+		
+
+        Homework
+		Q1find the sum of three number
+
+
+
+
+
+
+3 day   
+	camelcase convention (firstName, lastName, middleName) and the variable name must be descriptive (Sum ,average)
+	Define undefined
+        export  and import  of variable (using variable outside file)
+
+	conveet to Number, String, Boolean
+         	String(0)
+	 	Number("425") //for advance use  +"425"
+		Boolean()
+		parseInt("3.45") (3)
+	truthy and falsy value
+console.log(Boolean("false"));
+"abc"=>true
+""=>false
+" "=>true
+"false"=>true
+"true"=> true
+"0"=> true
+
+//number
+0=>false
+1=>true
+	 
+	
+        if else and else if with example
+//if isMarried is true clg he is married else clg he is not married
+	else block will execute if  if block does not gets execute
+//if age is greater than 18 "he can enter bar" else "he can not enter bar"
+
+//if gender is male => He is male
+//if gender is female => she is female
+//if gender is other than male and female  => other
+// else none
+
+
+age  0 to 18   => Underage
+age  19 to 60  => Adult
+age  61 to 150=> Old
+else none
+
+if (age === 1000) {
+  console.log("L");
+} else if (age === 100) {
+  console.log("C");
+} else {
+  console.log("Z");
+}
+
+if (age === 100) {
+  console.log("B");
+} else {
+  console.log("nitan");
+}
+
+if (age === 1) {
+  console.log("ram");
+} else if (age === 100) {
+  console.log("shyam");
+} else {
+  console.log("other");
+}
+
+	if with if
+	else with if 
+		a) example can watch movies and can not watch movies
+		b)	if age is 25,  console your ticket is free
+			if age is 26,  console your ticket cost 100
+			if age is 27,  console your ticket cost 200
+			if age is other than 25,26,27 console you are not allowed
+		c)      if age [from 1 to 17],  console your ticket is free
+			if age[18 to 25 ],  your ticket cost 100
+			else,  your ticket cost 200
+			after complitin add the below conding and try to see the effect
+			if age===17 your ticket is 150 (if else works from top to bottom approach)
+
+Guess the output
+if (false) 
+  console.log("a")
+  console.log("b")
+
+
+       
+	normal function and arrow function eg(sum)
+function
+    define 
+    call  => using parenthesis   
+    function will not run until and unless it is called
+    pass value
+        parameter (function defined),  argument (function call)
+        it is not necessary to be same number of argument and same number of parameter 
+
+    default value
+    return
+        what does return do
+        function without return => try to call function by storing it in variable
+        function with return
+        always put return at last
+
+        make a add, sub, mul, divide function  (pass two values, and return)
+          make a function named isGreaterThan18 pass age, the function must return true if the given age is greater than 18 else it must retunn false
+	make a function named isEven, pass one number , the function must return true if the given number is even else it must return false
+
+Take away point
+ to run function we must call that function
+ in javascript it is not necessary to have same number of argument and parameter
+ when return is called inside function
+first the function will termination
+and the control jumps to the line where it is called
+then it replace that function call with returned value
+so always write code above the return
+11)
+we have two function
+function without return  => while calling function call like sum()
+function with return   => while calling function call  like let s = sum()
+
+
+arrow function
+		define, call (just replace if with function)
+		pass a value to the function(argument) and get the passed value (parameter)	
+		function with return (with its execution)
+			return number, string
+			retrun function	
+ 			 if there is not return
+			 by default function  will return with value undefined
+                function with default value
+		show a javascript can return only one value
+                show a javascript variable can hold data as well as function
+		show a javascritp can return both data and function
+
+		make a normal function that takes two input, and return sum of that value
+		make a normal function that takes two input, and return average of that value
+		
+
+       export and import of a function
+       % operator 
+	Homework 
+		
+                a) make a arrow function name is18 pass a value ,the function must return true if the given age is 18 otherwise return false
+		b) make a arrow function named isGreaterThan18 , pass a value , the function must return true if the given age is greater or equals to 18 otherwise return false
+		c) make a arrow function that take a number and return you can enter room only if the enter number is less than 18 else you can not enter
+		d) make a arrow function named isEven , pass a value, that retrun true if the given number is even else return false
+		e) make a arrow function that takes 3 input as number and return average of given number
+		f) make a arrow function that takes one input as number and return "category1" for number range from 1 to10,  return "category2" for number range from 11 to 20, return "category3" for number range form 21 to 30
+                g) make a arrow function that takes a input as number  that perform
+		        if age [upto 17],  retrun your ticket is free
+			if age[18 to 25 ], return  your ticket cost 100
+			if age[>26],  return your ticket cost 200
+           
+ 			
+                h) make a function that takes input as number and return outupt You can watch movies if input is greater or equal to 18 else return "You are not authorized to watch movie"
+                ji make a arrow function named canEnter, pass a value , the function must return true if the given value either 18 or 25 or 30 else return false
+
+
+
+v   
+
+		
+
+4 day 
+
+
+	define what is data and what is function and show we can store function in a variable
+ 	string literals
+		we can use `` to define	string a (problem of single quotes and double quotes)
+		 how to call variable inside backtick ${}
+ 		${} inside we can do js operation  such as add, sub , mul calling variable, calling function etc
+		problem of string literals
+		when to use string literals
+		examploe of my name is nitan and surname is thapa 
+
+	arrow function
+	Home work
+		a) make a arrow function named sum(num1,num2) , pass 2 inputs ann it must return  the sum of num1 and num2 is num3
+                 here num1 and num2 and num3 is number do this by stringlitral concept
+                b) make a arrow function named isNitan(name), pas a inputs and return true if the given input nitan else false
+                c) make a arrow function that takes number as input and
+			if age [1 to 12],  return  since your age is ${age} your ticket is free
+			if age[13 to 60], return since your age is ${age} your ticket cost 80
+			if age[61 to 80 ], return since your age is ${age} your ticket cost 100
+			if age[>80], return since  
+                d) make a arrow function that takes a number as input and 
+                      
+			Percentage >= 80 return  Grade B
+			Percentage >= 70 return  Grade C
+			Percentage >= 60 return  Grade D
+			Percentage >= 40 return  Grade E
+ 			Percentage >= 90  return Grade A
+			Percentage >= 80 return  Grade B
+			Percentage < 40 return  Grade F
+
+
+
+
+	
+
+
+
+
+
+		
+		
+
+
+
+
+5) day  
+        (confusion for begineer strign and variable) ("a" is string a is variable) (error they may encountred)
+
+	string
+		how to declare it
+		string is not mutable
+		string methodes to learn
+
+                                string.toUpperCase()
+				string.toLowerCase()
+				string.trim() , .trimStart()   , .trimEnd()
+				string.length (vvvimp .length is property and .trim() is methode				
+				string.startsWith("ram")
+				string.endsWith("n")
+
+
+				string.includes("nitan)
+					if the sequence exist the outupt will be true else it will be false
+				string.replaceAll("a","b")  //ie replace all a by b
+				string.replace("a","b")
+
+	Q 
+		make a arrow function that takes a input and return its upperCase version
+                make a arrow function that takes a input and return its lowercase version
+		make a arrow function that takes a input and return another string which is a trim version (remove both start and end space)
+		make a arrow function that takes a input and return true if the string starts with Bearear else return false
+		make a arrow function that takse a sentence  and return another sentence where all nitan is converted to ram
+		make a arrow function that takes input and return true if it Contain admin or superAdmin
+		make a arrow function that takes input as "    niTAn   " and return   "nitan" 
+		make a arrow function that takes a sentence and return total number of character in that sencence (using string.length)
+
+
+6 day
+	How function execute from memory prospective (code always run form top to buttom (it will not jump from buttom to top except loop)
+	what is javascript
+	undefined ( a variable is not initilized)
+	Rule to name a variable
+	== (value) and === (value and type)
+        && and || with if
+
+	array basic 
+		define array and initilize
+		how to get specific element of array
+		how to change specific element of array
+		how to delete specific element of array
+        Question
+		make a array of three element of best person
+		clg array
+		get second element
+		delete first element
+		get whole array and see weather it is deleted or not
+		change third elment
+		get whole array and see weather it is changed or not
+	
+
+
+	object basic
+		define object (compare array and object) (array has data) (but object has data with information) {name:"nitan"} here "nitan" is data and name is information
+		what is property , key value
+		how to get specific property of object
+		how to change specific property of object
+		how to add other porperty to the existing object
+		how to delete specific property of object
+		show object doesnot contain duplicate keys (the buttom code overwrite the top code)
+                what if info.age   (if age is not defined ) it will give undefined
+		info.age= "ram" , first it see ram in info if it found it overwrites else it add
+		oder does not matter 
+		find the length of object
+		converting object to array
+				Object.keys(info)
+				Object.values(info)
+				Object.entries(info)
+		converting array to object
+				Object.fromEntries(info)
+
+		
+
+		Object methode and propety
+		tell there is no length propety in Object (How to find length of Object)
+		make a function that will return true if the object is empty
+		this operator
+			this is only supperted by normal function
+		let info = {
+  name: "nitan",
+  surname: "thapa",
+  age: 29,
+  fullDetails: function () {
+    console.log(`my name is ${this.name} ${this.surname}. i am ${this.age}`);
+  },
+};
+
+	Question 
+		define object with key name ,location, contactNumber
+		get object	
+		change location  to gagalphedi
+		get object and see the effect
+		delete contactNumber 
+		get object and see the effect
+	
+
+
+
+7)day
+	Array methode
+		length
+                join
+		split(string methode)(beginer mistate string.split("")  //if there is no character for split always use empty string
+			make a arrow function that take a input as "my name is nitan thapa" and product output as ["my","name","is","nitan","thapa"]
+		includes
+		push , pop , unShift, shift (it directely change orginal array)
+		reverse //it gives new array , and change orginal array
+			make a arrow function that takes a input as array  and it retrun descending version of that array.
+		sort //it gives new array , and change orginal array ["a","b"] , ["ac","ab"] , [1,9], [9,10]=>number sorting doesnot work properlyQ
+
+Question realated to length
+make a arrow function
+pass array of names
+the fun must return "arrays length is greater than 3"  if passes array length is greater than 3
+else the fun must return "array length is less than 3"
+
+		
+Question related to includes
+Q1 make a arrow function
+pass array of  fruits
+the function must return "the fruits contain apple" if the array contain "apple"
+ else return "the fruits does not contain apple"
+
+	Homework
+a)let word = "my name is nitan thapa";
+// reverse whole word
+//output must be "ym eman si natin apaha"
+
+
+
+8)day
+	truthy and falsy value
+			//all empty is falsy but it is not valid in non-primitive data-type
+	type of operator
+	    let a = "0";
+
+if (typeof a === "string") {
+  console.log("the variable is string");
+} else {
+  console.log("the variable is not string");
+}
+	NaN and isNaN   eg ("a"*"b")  produce NaN
+		NaN===NaN   is false so how to check is NaN
+		isNaN("a")
+		isNaN("1")
+	it is not necessary to put {} if we have only one statement  
+	for Each
+	map methode
+
+      
+	Question
+		make a arrow function that take input as array and return , output in ascneding order
+		make a arrow function that take input as array and return , output in desending order
+		make a arrow function that take input as [1,2,3] and return [1,8,3] here ar[1] is changed from 2 to 8
+		make a arrow function which takes input as [1,2,3] and produce output as "1,2,3"
+                make a arrow function that take input as [1,2,3] , and return [1,2,3,4] by using push methode
+		make a arrow function that takes input as array of number and return the third largest number
+
+map
+
+	CLASWORK
+//basic
+	// [1,2,3] => [3,6,9]
+	// [1,2,3]=>[11,12,13]
+	// ["my","name","is"] => ["MY","NAME","IS"]
+	// ["my","name","is"] => ["myn","namen","isn"]
+        // ["my","name","is"] => ["MYN","NAMEN","ISN"]
+           [1,2,3]=>["1111","2111","3111"]
+ [1,2,3]=>["1000a","2111a","3222a"]
+	 make a arrow function  that takes input as [1,3,4,5] it must return [100,300,0,500] here odd number is multiplied by 100 and even number is multiplied by 0
+// do it by using function [1,3,4,5]  => [100,300,4,500] here odd number is multiplied by 100 and and even number is passed as it is
+	Make an array of numbers that are doubles of the first array eg input [1,2,3,4] output must be [2,4,6,8]
+	make a arrow function  that takes input as [1,2,3,4] it must return [2,0,6,0] here odd index  value is multiplied by 100  and even index value is passed as it is
+//       ["n","i","T","A","n"] => ["N","i","t","a","n"]	
+
+
+"my name is nitan thapa" => ["my","name","is","nitan","thapa"]  use split
+["nitan","is", "my", "name"] => "nitan is my name"   use join
+//intermidiate
+	 //a)"niTAn"=> "Nitan" 
+	//b) ["my","name","is"] => ["My","Name","Is"]
+	 //c)"my name is nitan" => "My Name Is Nitan"
+		
+
+		make a arrow function that takes input as word "my name is nitan" and it must conver the input to camelCase like "My Name Is Nitan"
+
+
+filter 
+	//output elements must be from input element
+         //filter must return true or false
+	//if return value is true then pass that element
+	//else not pass that element
+		filter even [1,2,6,3]=>[2,6]=====
+		filte greaterthan 17
+		filter positive number=====
+		filter string ["a",1,"b",3,"nitan",] = ["a","b","nitan"] (filter the string)
+		filter ["nitan", "ram","hari"] = ["nitan", "hari" ]  (fiter those string whose length is greater or equal to 4)====
+		filter only truthy value
+		[1,2,3,99,10] => [99, 10] =>filter value from 10 to 100
+		
+
+
+		
+
+
+
+		
+
+		
+ 
+9) day
+	filter methode
+	find methode
+		//it's ouput is not array
+		// output is one of the element of input
+		// if true is return it terminate loop else it see the next element
+		// // the output of the this methode will be one of the element of input or undefined
+	some methode
+	every method
+//some   => true =>flase
+//T => if one of the input return true
+
+//every => true =>false
+//T => if all of the input return true
+//questions
+// 1)check whether we have all  ages greater than 17 form the given input [1,2,20,30,40]
+// 2)check  whether we have nitan in the list ["utshab","nitan","ram","hari"]
+// 3)check whether we have all even number in the list [2,4,9,6]
+//4)check whether all students get pass mark from the list [ 40,30,80] here pass marks is 40
+//5)using some methode finde weather we have Bearer in the the string "Bearer token"
+//6) check whether a person has smoking habit   ["smoking", "drinking", "biting nails"]
+
+
+	includes
+// 1)  using includes method find weather we have Bearer in the the string "Bearer token"
+// 2) lets suppose we have roles list as ["admin", "superAdmin", "customer"] check weather the array has admin
+	=> make a arrow function pass one value  the function must return true if the given value is either admin or superAdmin or customer
+        => make a arrow function pass string , the function must return true if the given string contains Bearer		
+
+
+			Array methode and property 
+			split
+			join
+			push , pop , unShift, shift (it directely change orginal array)
+			includes
+			reverse //it gives new array , and change orginal array
+					reverse the "nitan" to "natin"
+			sort //it gives new array , and change orginal array
+			forEach
+			map
+			filter
+			at
+				Question
+				find the last element using at methode
+			slice
+				//it is used to get slice(tukra)
+				[1,2,3].slice(startingIndes, EndEndex)  => End index must be greater by 1
+				[1,2,3].slice(startingIndex)  => then all data will shown
+				// it return new value but does not change orginal value
+				
+			splice
+				//it is develeoped to modified orginal value (input) (focus from this side)
+				ar1=["a","b","c","d","e"].splice(starging Index, number of element to dlete, "e1","e2")
+				here e1 and e2 are element which are added if 
+				if
+				.splice(2,2,"e1","e2") =>ar1 =["a","b","e1","e2","e"] and it return ["c","d"]
+				.splice(2,0,"e1","e2) => ar1=[a","b","e1","e2","d","e"]  and it return []
+				.splice(2,2) => ar1=["a","b","e"]
+				.splice(2) => ar1 = ["a","b"]  and return ["c","d","e"]//// if no of item to deleted is missing then it will  removed all item to the end
+			flat => it is used to open wrapper of array
+				let ar1 = [1,2, [1,3], [[1,2],[3,4,5]]]
+				console.log(ar1.flat(2))
+			
+
+
+
+
+Conclusion
+// map is used to modify elements of input
+// where as filter is used to filter elements of input
+
+				
+
+
+
+
+
+
+
+10) day
+	remove whole array
+        Error
+		throw error 
+			make a  arrow function that will takes one input and it must throw error if input lenght is less less than 3 with message "Input length must be at least 3 character long"
+			make a arrow function that takes input as age and it will throw error if age is less than 18 with message ("you are not allow to join team")
+
+		handle error using try and catch (execution of try and catch}
+			it is developed to avoid system crash
+
+	Destructuring
+		Array destructuring
+		Object destructuring //while destructuring order does not matter 
+		
+       		alias of object (in object desturcturing)
+		//alias means other name
+		let { name: manName, age } = { name: "nitan", age: 29 };
+		let { name: countryName, area } = { name: "nepal", area: "147181" };
+		//alias is used to avoid duplicate name  
+		let { name: countryName=30, area } = { name: "nepal", area: "147181" };
+		 always place default value after the alias
+	Default value 
+		with Array destructuring
+		with object destructuring
+		with function
+		mixed 
+			  let fun = ({ name = "aaaaa", age }, { address, phoneNumber }) => {
+    				console.log(name);
+    				console.log(age);
+    				console.log(address);
+    				console.log(phoneNumber);
+  				};
+
+  			  fun({ age: "29" }, { address: "gagalphedis", phoneNumber: 9849868999 });
+        Spread Operatror
+		spread operator is a wrapper opener
+               Array 
+			let ar11 = [...[3,4,5]]
+			let arr12 = [1,2,...[3,4,5]]
+			let arr2 = [1,...ar1,...ar2,3,4]
+
+
+                        // let ar1 = [1, 2];
+			// let ar2 = ["a", "b"];
+			// let ar3 = ["z", "y", ...ar1, "k", ...ar2, "c"];
+
+	      Object
+			let info1={name:"nitan",age:"29}
+			let info2 = {address:"gagalphedi"}
+			let info3={...info1,...info2}
+
+			let info1 = { name: "nitan", age: 29 };
+			let info2 = { name: "sujan" };
+
+			let info3 = { ...info1, ...info2 };
+			console.log(info3);
+
+	//spread operate is used while making new arrray or new object
+	//but rest operator is uses if there exist giver and receiver and it is always use at receiver section
+	// ...
+//it is used if there exist giver and receiver
+// rest operator is used at receiver section
+//it must be placed at last
+
+			
+        Rest Operator
+		 it is used at receive section
+		 it takes rest of value so it is named as rest operator
+			if rest of value is the collection of value then [ ] is used to take that data
+			if rest of value is the collection of key , value pair then  { } is use to take rest of data
+                 with function
+	         while array destructuring
+		 while object destructuring
+		 make a function that takes any number of inputs and returns the sum of all those inputs
+        Default value 
+                 with function
+		 while array destructuring
+                 while object destructuring 
+   
+
+
+
+
+11) 
+   	primitive and non primitive
+		a) let ar1=[1,2] let ar2= ar1  ar1.push(3) =>   clg ar1 and ar2
+		b) let ar1= [1,2] let ar2= [1,2]  let ar3= ar1     clg ar1===ar2  clg ar1===ar3
+		c) memory allocation in primitive and not primitive 
+			if variable is copy of another variable  (non primitive data will not create memory for that variable instead it share memory)
+		d)=== meaning in case of primitive an non primitive
+			explain with memory point of view
+                        let a=1 and b= a   a=3   (console a , b) it gives 3,1)
+                        let a=[1,2] and b=a   b=[3,4] (console a,b ) it gives ([3,4] and[1,2] 
+			let a=1 and b=1 a===b  it is true
+			let ar1=[1,2] and ar2 = [1,2] 	ar1===ar2 =>false
+                        let ar1=[1,2] and ar2=ar1      and ar1===ar2 =>true	
+			in primitive  ===  check weather value is same
+			in noPrimitive === check weather the share same memory location	
+//memory allocation fro primitive and non-primitive
+
+// in primitives 
+// for every let a new memory space is created 
+
+
+// in non primitive 
+// if there is let a new memory space is created but first it see whether the variable is copy of another variable
+//if the variable is copy of another variable then at that time 
+// it will not create memory for that variable rather it share memory
+
+
+
+
+	setTimeout  and setInterval
+		a) setTimeout and setInterval is asynchronous function (any function that push task to  background (browser)
+		b) when does que function execute
+		c) javascript and browser are diffrent
+		 console.log("nitan) setTimeout(()=>{console.log("hello")},0)  console.log("ram")
+				it means after 0 sec the callback is pushed to the browser memory queue .It doesn't mean code is executed after o sec.(setTimout guarantee min time that the function will execute but doesn’t guarantee exact time)
+		d) timing (setTimout gaurantee then min time after which the function will execute but dont gaurantee exact time
+	
+//guess the timing		
+console.log("a")
+setTimeout(()=>{console.log("hello")},2000) 
+TASK THAT takes 5 Sec
+console.log("b")
+
+  		setTimeout(() => {
+    		console.log(2);
+  			}, 3000);
+ 		 setTimeout(() => {
+    			console.log(3);
+  			}, 0);
+  		console.log(4);
+		
+Why memory queu
+setTimeout(() => {
+  console.log("5s");
+}, 3000);
+
+setTimeout(() => {
+  console.log("2s");
+}, 2s);
+
+setTimeout(() => {
+  console.log("1s");
+}, 1000);
+
+/* 
+
+any task that takes 7 s
+=>a
+
+ */
+
+
+Does setTimout guarantee the exact time
+setTimeout(() => {
+  console.log("2s");
+}, 0);
+
+setTimeout(() => {
+  console.log("1s");
+}, 1000);
+
+/* 
+
+any task that takes 7 s
+=>a
+
+ */
+
+
+event loop 
+	it continiously monitor call stack and memory queu
+	if call stack is avilabe
+	it pushes the task from  memory queu  to call stack
+			
+
+
+
+12)       scope
+	a)let and const difference
+	block level scope full conept
+		 let variable scope (it is known within a block) 
+		 but we can not call let variable before it is defined(line)
+		 we can not define let variable twice  (but at its child block it is possible.
+		 a block can access its parents (parent , grandparent etc ...)  valriable but vice versa is not true
+		(Scope chaining) 
+		 : At first a variable is searched in its own memory space ,if not found then variable is searched in its parent if  not again  thereby searched in grandparents.
+
+
+// 1) a variable will be known inside its block only
+// 2)inside block it is known from the line where it is defined
+// 3) a parent variable can be access by child but vice versa is not possible
+// 4) a block can not have same variable , but same variable can define in different block
+// 5) if any variable is called in block , first it search in its  own block if it does not find that variable it will search in its parent block and so on
+// 6) if any variable is changed in a block ,
+// first it search the variable in its own block if the variable exist it change that variable
+// if the variable does not exist in that block it  search variable in parent block if it finds that variable then it change the parent variable
+
+  //  a will be known within a block
+  // it will be know from where it is defined in that block
+  {
+    let a = 5;
+  }
+
+{
+  let a = 1;
+  {
+    let a = 5;
+  }
+}
+// we can not redefine same variable(name)  in same block
+// but we can redefine same variable(name) in different block
+
+  // first it see the variable in its own blok
+  //  if it find that variable it will call that variable
+  //  other wise it will search in its parent and show on
+ {
+    let b = 7;
+    {
+      let b = 8;
+      console.log(b);
+    }
+    console.log(b);
+  }
+
+
+ // while changing variabel
+  //first it see the variable in its own blok
+  //  if it find that variable it will change that variable
+  //  other wise it will change parent variable
+  {
+    let c = 7;
+    {
+      let c = 8;
+
+      c = 10;
+
+      console.log(c);
+    }
+    console.log(c);
+  }
+
+  {
+    let d = 7;
+    {
+
+      d = 10;
+
+      console.log(d);
+    }
+    console.log(d);
+  }
+
+
+
+ 		//guess the output
+a)************* 
+let a=3
+{
+let a=4
+}
+console.log(a)
+
+
+b)*******
+let a=3
+let b=9
+ {
+let a=4
+    {
+	a=5
+
+    }
+console.log(a)
+
+ }
+console.log(a)
+console.log(b)
+
+
+	b)this keyword with object
+		this keyworkd is not supported on arrow function
+		this points itself
+		  let obj = {
+    			name: "nitan",
+    			surname: "thapa",
+    			fullName: function () {
+     			return `${this.name} ${this.surname}`;
+      			// return `${obj.name} ${obj.surname}`; //it is also possible  but this is used to clear this concept
+    				},
+  			};
+		
+	c)import and export details with ../../ concept
+		How to write path
+				 
+				. means its own folder
+				../ means its parent folder
+				/ is used to say aroko
+				.../is not possible
+				eg 
+
+
+//example 1 //lets import any thing from a file
+
+					src	
+					   a.js ------------------------
+					   b.js   
+					   fol1
+						c.js  
+						fol2
+						    d.js    "../../a.js" 
+which is the folder of fol2
+which is the parent of fol2
+
+
+//example 1 //lets import any thing from c file
+					src	
+					   a.js  
+					   b.js
+					   fol1
+						c.js -----
+						fol2
+						    d.js  "../c.js"
+//example 3 // lets import any thing form d  (a)
+					src	
+					   a.js  "./fol1/fol2/d.js"
+					   b.js 
+					   fol1
+						c.js 
+						fol2
+						    d.js -------------------
+					   
+					  
+
+		export by name 		
+				in a module (or file we can export one or more variables
+				{} braces is used to import
+				while import we must use same name that is used for export
+				
+				
+ 		export by default (no need curly braces and same name)
+
+				in a module (or file we can export onely one variable
+				{} braces is not used to import
+				while import it is not necessary to use same name ie  used to export that is we can use different name
+
+
+		// in export by name explain alias concept
+
+
+
+
+		
+	d) use of of || for default value (not good for boolean)
+		  || can be used to initilize the variable
+			// during initilization first it looks for first value if the value is truthy value it returns the truthy value else it will search next truthy value
+			// if all are falsy value it returns last falsy value
+		 let name="nitan"
+		 let age=29
+			let c=name||age||""
+		what if all are falsy (last is choose)
+        e) use of ??(nullish) for default value 
+		for || all are falsy value
+		but ?? only null and undefined are falsy value
+		let score=0
+			realScore = score||60 
+			realScore = score??60
+
+// 
+	make a pick function that takes 2 input one is obj and another is arr and it must return filter version of that obj
+	ie 
+        if pick({name:"nitan",age:29, roll:425},["name"])//it must return {name:"nitan"}
+	if pick({name:"nitan",age:29, roll:425},["name","age"])//it must return {name:"nitan",age:29}
+		
+				let pick=()=>{
+
+			let pickedObj={}
+
+			arr.forEach((value,index)=>{
+      			pickedObj[value]=obj[value] 
+			}
+		return pickedObj
+		}
+			
+
+
+	e) Reduce methode
+		can produce any thing from the combination of all element of array
+		example with  of reduce with some
+                         [1,2,3].reduce((pre,cur)=>{
+				return pre+cur
+					},0)
+			here pre is previous value and it is the value which is return by function in before execution
+		example 2 using reduce methode find the product of all element  [1,2,3,4]   output must be  24
+		Homework find those element whose lenght is the highest ["nitan","utshab","ram"]
+
+		2)find the sum of all even element [ 2,3,2,4]
+
+
+		3) find sum of all product
+
+			let products =[
+{name:"earphone", price:1000},
+{name:"battery",price:2000},
+{name:"charger",price:500}
+]
+
+
+
+
+					]
+
+		4) let ar1 = [
+  {
+    name: "nitan",
+    gender: "male",
+  },
+  {  
+    name: "sita",
+    gender: "female",
+  },
+  {
+    name: "hari",
+    gender: "male",
+  },
+  {
+    name: "gita",
+    gender: "female",
+  },
+  {
+    name: "utshab",
+    gender: "other",
+  },
+];
+// output must {
+// male:[
+// {
+// name:"nitan"
+// gender:"male"
+// },
+// {
+// name:"hari"
+// gender:"male"
+// }
+// ],
+// female:[
+// {
+// name:"gita"
+// gender:"female"
+// },
+// {
+// name:"sita"
+// gender:"female"
+// }
+// ],
+// other:[
+// {
+// name:"utshab"
+// gender:"other"
+// }],
+// {
+	
+
+
+
+
+
+13)    
+	when undefined is shown
+		while variable is declared 
+		during function defination if the parameter is not passed
+		in object destructuring and array destructuring
+
+        use case of || for default value  
+        use case of && for only if
+
+14)
+	flatMap
+
+	Math.random() it gives random data form [0 to 1]
+	Math.random()*10 it gives random data form  [0 to 10]
+	
+	converting decimal to integer
+ 		Math.round(1.5)
+		Math.ceil (1.23) with -
+		Math.floor() with -
+	date
+		new Date() gives current date
+		new Date().toLocaleString()
+		new Date().toLocaleDateString()
+		new Date().toLocaleTimeString()
+
+
+// yyyy-dd-mm   // dd/mm/yyy
+//
+
+
+15)
+	null 
+
+		
+		
+	typeof  primitive and not primitive
+		primitive =>string, number, boolean, undefined, null
+			   => though type of null is object it is considired as primitive and is consider as a bug of js
+		nonprimitive => obj, arr, error, set, date 
+	set
+		set only remove duplicate value of primitive data type
+			//set remove duplicate value in case of primitive
+		// and in case of non-primitive it remove duplicate address ie 
+		let a=[1,2]
+		let b=a
+		new Set([...a,b]) = [[1,2]]
+ 
+
+	NaN
+
+	JSON.stringify()
+	JSON.parse()
+
+// solve the question 
+	[ 1,2,1,["a","b"],["a","b"], ["a","b"]]===[1,2,["a","b"]]
+
+
+
+
+
+
+	Dynamic keys
+Q1)
+let fruits = [
+  { Apple: 1, Orange: 7, Grapes: 3 },
+  { Grapes: 6, Lemon: 4, Banana: 8 },
+  { Orange: 5, Pineapple: 7, Apple: 1 },
+];
+
+// it must produce output
+// {
+//     Apple:2,
+//     Orange:12,
+//     Grapes:9,
+//     Lemon:4,
+//     Banana:8
+//     Pineapple:7
+// }
+//trick for Q1 use reduce and dynamic
+
+Q2
+let ar1 = [
+  {
+    name: "nitan",
+    gender: "male",
+  },
+  {
+    name: "sita",
+    gender: "female",
+  },
+  {
+    name: "hari",
+    gender: "male",
+  },
+  {
+    name: "gita",
+    gender: "female",
+  },
+  {
+    name: "utshab",
+    gender: "other",
+  },
+];
+// output must {
+// male:[
+// {
+// name:"nitan"
+// gender:"male"
+// },
+// {
+// name:"hari"
+// gender:"male"
+// }
+// ],
+// female:[
+// {
+// name:"gita"
+// gender:"female"
+// },
+// {
+// name:"sita"
+// gender:"female"
+// }
+// ],
+// other:[
+// {
+// name:"utshab"
+// gender:"other"
+// }],
+// {
+
+//trick for Q2 is use reduce and dynamic object property
+
+
+
+Extra feature in js
+in arrow function no need use curly braces and return
++"123" it will convert any thing to  number
+!!"abc" it will convert any thing to string
+!true it will gives false
+optional chaining
+	let info = {
+  name: "nitan",
+  father: {
+    age: 60,
+  },
+};
+
+	
+arr.toString() => [1,2,3]=>"1,2,3"
+
+arr.length=2  it will change orginal array length to 2 and remove other value
+	Q1 if ar1 = [1,2,3,4,5,6,7,8,9,10,11,12,13] 
+		find the first 8 element
+if keys and values are same no need to write both instead you can write one
+
+new Set([1,2,3,{name:"nitan}])  set remove duplicat elment but if elmenen non primitive then it can not remove it.
+//set remove duplicate value in case of primitive
+// and in case of non-primitive it remove duplicate address ie 
+let a=[1,2]
+let b=a
+new Set([...a,b]) = [[1,2]]
+ 
+
+
+
+
+	
+
+
+
+
+
+
+
+React
+1) days
+
+//overview of
+	// frontend // backend// database => explain by the use of job seeker register
+	// forntend 
+		html => 
+		css => is used to beautify
+		react => is used to deals with data
+
+
+
+Installation 
+
+How to make react application
+npx create-react-app my-app
+ for mac sudo  npx create-react-app my-app  
+
+How to run react application
+npm start
+ for mac if npm start doesnot work use sudo npm start
+if not installed use this npm install -g create-react-app
+
+
+Print your name in browser
+React can return div
+you must use only one wrapper
+
+Basic html element
+	p (opening and closing tag)
+	h1, h6
+	img (how to show image in react  in img  .  means public)
+	a with href and target=_blank
+	div
+	inline and block element
+	br tag does not supprot 
+//console will appear at console pannel (developer panel)
+// give style to the html tag
+	//internal
+	//external (three step process) =>(define, import , use)
+
+//what is displayed in the browser (normal panel) (any thing that is return inside  return (as html tag) will return on browser
+How to perform javascript operation inside and tag
+
+
+	
+
+
+Revison of 
+	html tag
+	html children
+	attributes (props)	
+
+Component	
+	Make one component (define and call)
+	difference between component and function
+	why the firstLetter of component must be capital
+	show component is the custom tag
+	using rfce
+	A function can only return one value
+	
+props	
+	props are the value which are passed to the component
+	pass props from parent to child
+	get props , in general and using destructuring
+	if props is other that string then we must use curly braces
+
+
+use .jsx instead of js if file is used to make component
+
+
+
+if you got problem during save in mac use this command at terminal
+sudo chown -R username directory_name
+for directry path click to the director it will directory_name
+
+
+
+2) days
+
+what is jsx(javascript with html) (we can write html in js) recommend to use .jsx extension if file is use for component
+inline styling
+	    <p style={{ backgroundColor: "red", color: "white" }}>
+onCick event with button click
+Map methode  with array [ "nitan", "ram ", "hari"] print my best friend is nitan, my best friend is ram ....etc
+Ternary operator	
+	diff between if else and ternary ( ternary return something but if else does not   , if we use ternary we must use else parth 
+	 age>=18<div>he can enter room</div>
+else<div>he can not enter room</div>
+	  // (num === 16)  <div>your ageis 16</div>
+  //          (num === 17)  <div>your ageis 16</div>
+  //          (num === 18)  <div>your ageis 16</div>
+  //         <div>your age is neither 16 ,17,18</div>
+
+// num is less than or equal 39   fail
+  // num [40-59]  third division
+  //  num [ 60-79]  First division
+  //  num [80-100]  distinction
+
+	
+tell we can not use if else ,defining variables inside any tag
+in normal variabe store tag (show we can storer even tag in variable) and call it
+
+//effect of different data inside tags
+//string== works normally inside tag
+//number= works normally inside tag
+//boolean => boolean are not shown in tag
+//array
+// => wrapper are disappear
+// => element are placed one by one without comma
+//obj
+//null ===> it will not shown
+//undefined ===> it will not shown//obj ==> you can not use obj as react child or html element child
+//obj ==> you can not use obj as react child or html element child
+
+
+3) day
+	//a component will render only  if state variable  change
+
+useState
+	define variable using useState
+	call variable
+	change variable on button click
+		example of counter (increment, decrement, reset)
+		show and hide image
+		show and hide image using toggle
+		show and hide image using toggle 
+				if image is shown display hide buttonn
+				if image is not shown display show button
+		show and hide component
+		
+	show how page render when a state variable is change(when initial and previous value changes then a page will be render)
+	show when a page render all sub component inside(or child component) it will render
+	compare normal  variable and useState variable (do it last)
+		const DiffNoramStateVariable = () => {
+  //when normal variable gets changed page will not render
+  console.log("hello");
+
+  let count = 0;
+  return (
+    <div>
+      {count}
+      <br></br>
+      <button
+        onClick={() => {
+          count = count + 1; //1
+          console.log(count)
+        }}
+      >
+        increment
+      </button>
+    </div>
+  );
+};
+
+export default DiffNoramStateVariable;
+
+make two count1 with 0 and coutn2 initilized with 100 variable initialize it  and show
+// if any state variable is changed then 
+//the the component will re execute
+//such thate the state variabl which is updated hold the updated value
+//and other state variable hold previous value 
+//note it is not necessary , a component will render when setName, seAge or set...  is called
+
+// other things work normally 
+
+a) counter exapmple
+ make  a component that is use for increment and decrement and reset the count
+	ie make a state variable initilize 0 as initialvalue
+	make a button named Increment when it is clicked the variable must be increase by one
+	make a button named Decrement when it is clicked the variable must be decrease by one
+        make a button named Reset when it is clicked it rest the count to 0
+
+Infinite Loop in count example
+
+b) show image and hide image
+b) show image and hide image in a button click
+
+b) make a component that is use to hide and show data
+	make a state variable showError and initilized with false
+	make a button with name show Error which when clicked  "Error has occured " will shown in userpanel
+	make a button with name hide Error whinch when clicked "Error has occurred" will disappear
+
+c)make a component that is use to hide and  show data
+	make a state variable showError and initilized witht false
+	a  button with name Toggle which clicked
+	(on first clicked ) "Error has occured" must be displayed on userPanel
+	(on second click) "Error has occured" must be disappeared
+	(on third click) " Error has occured" must be displayed on userPanel
+	(on fourth click) "Error has occured " must be hide
+	.....and show on
+
+d)hide and show component using useState
+
+when does setState function will run (it will run at last)
+	setState is asynchronous function
+
+
+
+
+
+4)
+
+//use state 
+	Guess the output
+
+1) 
+	import React, { useState } from "react";
+
+const CheckArray = () => {
+  let [arr1, setArr1] = useState(1);
+  console.log(arr1);
+
+  return (
+    <div>
+      CheckArray
+      <br></br>
+      {arr1} 
+      <br></br>
+      <button
+        onClick={() => {
+          setArr1(2);
+          setArr1(3);
+          setArr1(4);
+        }}
+      >
+        change
+      </button>
+    </div>
+  );
+};
+
+export default CheckArray;
+//conclusiton setArr1 is asynchronous and it execute at last
+
+
+
+2)
+import React, { useState } from "react";
+
+const CheckArray = () => {
+  let [arr1, setArr1] = useState(1);
+  console.log(arr1);
+
+  return (
+    <div>
+      CheckArray
+      <br></br>
+      {arr1}
+      <br></br>
+      <button
+        onClick={() => { 
+          [1, 2, 3].forEach((value, i) => {
+            setArr1(value);
+          });
+          console.log(arr1);
+        }}
+      >
+        change
+      </button>
+    </div>
+  );
+};
+
+export default CheckArray;
+
+
+3)
+import React, { useState } from "react";
+
+const Nitan = () => {
+  let [str, setStr] = useState("nitan");
+
+  // sint str is string thus before rendering it check weather value is same as
+  //since arr is non primitive thus before rendering it check weather memory location is same
+  let [arr, setArr] = useState([1, 2, 3]);
+
+  console.log("i am run");
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          setArr([1, 2, 3]);
+        }}
+      >
+        {" "}
+        change Arr
+      </button>
+      <br></br>
+
+      <button
+        onClick={() => {
+          setStr("nitan");
+        }}
+      >
+        {" "}
+        change Str
+      </button>
+    </div>
+  );
+};
+
+export default Nitan;
+
+
+4)
+//conclustion when button is clicked component will not render because it memory locatioin is same
+import React, { useState } from "react";
+
+const Nitan = () => {
+  let [arr, setArr] = useState(["c", "a"]);
+
+  console.log("i am run");
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          let sortedArr = arr.sort();
+          setArr(sortedArr);
+        }}
+      >
+        {" "}
+        change Arr
+      </button>
+      <br></br>
+    </div>
+  );
+};
+
+export default Nitan;
+
+5)
+4)
+//conclustion when button is clicked component will not render because it memory locatioin is same
+import React, { useState } from "react";
+
+const Nitan = () => {
+  let [arr, setArr] = useState(["c", "a"]);
+
+  console.log("i am run");
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          let sortedArr = arr.sort();
+          setArr([...sortedArr]);
+        }}
+      >
+        {" "}
+        change Arr
+      </button>
+      <br></br>
+    </div>
+  );
+};
+
+export default Nitan;
+
+
+
+
+
+
+
+what is hook
+Rules of Hooks
+	it must be defined inside the component body.(it should not be defined outside the function body)
+	//always defin hook inside the function at top lever (not in return)
+	//imp rules dont call any hooks in normal function 
+	//only call hooks in react component
+
+Infinite Loop in count example
+	// always put setCount on an event (eg button click) or inside useEffect
+// other wise it will trigger infinite loop
+s
+Prop drilling concept
+	Make First componet   
+	Make Second Component  second is child of First
+	Make Third Component   third is child of second
+	Now show how to pass props form first to second  
+	show we can not pass props to third directly (which is solved by redux)
+	Shwo A componet will rend if its own state changes or if one of the parent state changes
+
+
+	
+useEffect practice
+ 	first render (the code inside it will run)
+        but from second render the code inside useEffect will run when its depency changes
+	what happen when there is []
+	show useEffect code will run at last when all code is run because it is asynchrous function
+ 	useEffect is asynchronous function (it will execute at last)
+	we can use multiple useEffect
+		example
+			import React, { useEffect, useState } from "react";
+
+const LearnUseEffect = () => {
+  let [count1, setCount1] = useState(0);
+  let [count2, setCount2] = useState(100);
+  let [count3, setCount3] = useState(200);
+
+  console.log("first fist");
+  useEffect(() => {
+    console.log("nitan");
+  }, [count1, count2]);
+
+  useEffect(() => {
+    console.log("ram");
+  });
+
+  console.log("seconde");
+
+  return (
+    <div>
+      LearnUseEffect
+      <br></br>
+      count1 is {count1}
+      <br></br>
+      count2 is {count2}
+      <br></br>
+      count3 is {count3}
+      <br></br>
+      <button
+        onClick={() => {
+          setCount1(count1 + 1);
+        }}
+      >
+        increase count1
+      </button>
+      <br></br>
+      <button
+        onClick={() => {
+          setCount2(count2 + 1);
+        }}
+      >
+        increase count2
+      </button>
+      <br></br>
+      <button
+        onClick={() => {
+          setCount3(count3 + 1);
+        }}
+      >
+        increase count3
+      </button>
+    </div>
+  );
+};
+
+export default LearnUseEffect;
+
+
+example 2 we can have multiple use Effect
+	import React, { useEffect, useState } from "react";
+
+const UseEffectHook3 = () => {
+  useEffect(() => {
+    console.log("i am useeffect 1");
+  }, []);
+  useEffect(() => {
+    console.log("i am useeffect 2");
+  }, []);
+
+  return <div>We can have more than one useEffect</div>;
+};
+
+export default UseEffectHook3;
+
+
+//when does useEffect function run?
+// if dependency exist
+//at first render --> the function will run
+//from second render --> function will run if  any dependency changes
+
+//if dependency does not exist
+//for every render the function will run
+
+	
+	
+        conclusion
+		//( useEffect(function)) if you don't mention array then if component render the function will execute
+		//( useEffect(function,[])) if you place empty array then function will execute in first render only,ie the function will not execute in first, second , third ...render
+		//(useEffect(function,[a1,a2])) if you place array or [a1,a2] the function will execute in first render and from second render it will execute if a1 and a2 changes
+
+//when does useEffect function run?
+// if dependency exist
+//at first render --> the function will run (component did mount)
+//from second render --> function will run if  any dependency changes (update) (component did unmound)
+
+//if dependency does not exist
+//for every render the function will run
+
+
+
+//return function
+//it doesnot execut in first rendr
+//it will execut from second render to ...
+//it main feature of this functin is (it will execute when component is delete)
+//ie when component is deleted nothing execute except return part of the useEffect function
+
+
+
+
+//GUESS THE OUTPUT
+	WHY TO PUT JSON.Stringify(arr)
+	//because it  when arr is changed the page will render (thought the value is same) thus if we put JSON.stringify() it will only render if value is differenct
+import React, { useEffect, useState } from "react";
+
+const Nitan = () => {
+  let [str, setStr] = useState("nitan");
+
+  // sint str is string thus before rendering it check weather value is same as
+  //since arr is non primitive thus before rendering it check weather memory location is same
+  let [arr, setArr] = useState([1, 2, 3]);
+
+  console.log("i am run");
+
+  useEffect(() => {
+    console.log("i am useEffect");
+  }, [JSON.stringify(arr)]);
+
+  return (
+    <div>
+      <button
+        onClick={() => {
+          setArr([1, 2, 3]);
+        }}
+      >
+        {" "}
+        change Arr
+      </button>
+      <br></br>
+
+      <button
+        onClick={() => {
+          setStr("nitan");
+        }}
+      >
+        {" "}
+        change Str
+      </button>
+    </div>
+  );
+};
+
+export default Nitan;
+
+
+
+Explain life cycle of component  (explain form useEffect)
+	Component did mount	
+		it talks about 1st render
+	Component did update (it means state variable of component is changed)
+		it talks about 2, 3, 4 render
+	Component did unmount
+		when component is deleted
+
+Explain clean up function
+	For first render it does not gets execute
+	it execute from second render
+	it execute if component is unmount
+	example using setTimeout
+
+Explain different case of useEffect
+	without dependency
+	with [] dependency
+	with [count1, count2] dependency
+		let suppose component gets render due to count1 (Does useEffect run)
+		let suppose component gets render due to count2 (Does useEffect run)
+		let suppose component gets render due to count3 (Does useEffect run)
+
+
+
+
+
+
+5 day
+	return part of useEffect function	
+	externall css
+	children props
+
+        || for initilization
+	&& for callind div
+	sort methode  of array of string , array of number , array of object 
+
+	
+
+
+Day 6
+	Form 
+		a) first explaing button then explain input
+			const Form1 = () => {
+ 					 return (
+    	<>
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          console.log("form is submitted");
+        }}
+      >
+        <input type="text" placeholder="text"></input>
+        <br></br>
+        <input type="password" placeholder="password"></input>
+
+        <br></br>
+        <input type="email" placeholder="email"></input>
+        <br></br>
+
+        <input type="number" placeholder="number"></input>
+        <br></br>
+
+        <input type="file"></input>
+        <br></br>
+
+        <input type="date"></input>
+
+        <br></br>
+
+        <button type="submit">Send</button>
+      </form>
+    </>
+  );
+};
+	//Button type
+	// type="button"
+	// type="submit"	
+		input with type text
+			a) make a form with form element name and addres
+				for value, explain for only single letter in Input elemnt ie  only type one letter in input elemnt
+				use form tag with onSubmit  use e.preventDefault()(explay why later)
+				for each input use label with htmlFor, input with  id, placeholder, value, onChange
+				make a button with type submit
+				durin onSubmit always make a object which hold all information
+				import React, { useState } from "react";
+
+				const Form = () => {
+  				let [name, setName] = useState("");
+  				let [address, setAddress] = useState("");
+
+  				return (
+    					<div>
+      					<form
+        				onSubmit={(e) => {
+          				e.preventDefault();
+          					let obj = {
+           					 name: name,
+            					address: address,
+          						};
+
+          					console.log(obj)
+        					}}
+     						 >
+        			<label htmlFor="name">Name </label>
+       				 <input
+          				id="name"
+          				placeholder="name"
+          				type="text"
+          				value={name}
+          				onChange={(e) => {
+            				setName(e.target.value);
+          				}}
+        			></input>
+        			<label htmlFor="address">Address </label>
+        			<input
+          				id="address"
+          				placeholder="address"
+          				type="text"
+          				value={address}
+          				onChange={(e) => {
+            					setAddress(e.target.value);
+          				}}
+        				></input>
+
+        			<button type="submit">Submit</button>
+      					</form>
+   				 </div>
+  				);
+				};
+
+				export default Form;
+
+
+				
+			
+			
+		input with type email and password
+			a)Work make a form with element email and passwod 
+
+
+		textarea tag (it does not have type attribute)
+			it is same with input but it has extra two more attributes they are rows and cols
+			 <textarea
+          			id="description"
+          			placeholder="Description"
+          			value={description}
+          			onChange={(e) => {
+            			setDescription(e.target.value);
+          			}}
+          			rows={30}
+          			cols={100}
+       			></textarea>
+		
+		input with type checkbox
+			 it is used for elment which has value true or false
+			 note it has checked in place of value
+			 note it has e.target.checked in place of e.target.value
+			 <input
+          			id="isMarried"
+          			type="checkbox"
+          			checked={isMarried}
+          				onChange={(e) => {
+            				setIsMarried(e.target.checked);
+          					}}
+        		></input>
+
+
+
+		
+		input with type text , number,password , email,date
+		textarea
+		input with type file
+		button with type="submit" and onSubmit function with form
+		during onSubmit we send data in object format
+
+
+		give htmlFor and id for Focus
+
+Day 7
+		
+a) input with type radio (after select)
+      <label htmlFor="male">Gender </label>
+      <br></br>
+
+      {genders.map((item, i) => (
+        <>
+          {/* { label: "Male", value: "male" }, */}
+          <label htmlFor={item.value}>{item.label}</label>
+          <input
+            checked={gender === item.value}
+            id={item.value}
+            type="radio"
+            value={item.value}
+            onChange={(e) => {
+              console.log("onChange", e.target);
+              setGender(e.target.value);
+            }}
+          ></input>
+        </>
+      ))}
+
+
+
+b) select
+	in select we have two value
+	one value is directely linked with with state called state value
+	another values is linked with option called option value
+	e.target.value gives option value
+	to get select option value and state value must be same
+		
+      <label htmlFor="country">Country </label>
+      <select
+        id="country"
+        value={country}
+        onChange={(e) => {
+          setCountry(e.target.value);
+        }}
+      >
+        {countries.map((item, i) => (
+          <option value={item.value} disabled={item.disabled}>
+            {item.label}
+          </option>
+        ))}
+      </select>
+
+c) Conclusion
+important thing in form is all element must have value and onChange
+	But 
+	value=>all has value except in CR (checkbox and radio buton) which has checked in place of value
+	e.target.value=>all has e.target.value except for C(checkbox) which has e.target.checked
+	option has label and value
+
+
+
+day 8
+
+//how to hit api
+//axios to hit api
+	c=>post
+	r=>get
+	u=>patch
+	d=>delete
+	read all product on button click
+	create product on button click
+
+//do it all using button click
+
+
+//simple axios
+
+// for local
+
+
+
+try{
+let result = axios({
+      url: "http://localhost:8000/products",
+      method: "POST",
+      data: info,
+    });
+}
+catch(error){
+//note if you clg error it will only shown in mozilla (will not display in chrome or edge)
+console.log(error.response.data.message)
+}
+
+
+
+
+
+let result=await axios({
+        url:`https://fake-api-nkzv.onrender.com/api/v1/admin/login`,
+        method:'post',
+        data:info,
+      })
+
+
+//axios with token
+  let result = await axios({
+        url:`${baseUrl}/admin/my-profile`,
+        method:'get',
+        headers:{
+          Authorization: `Bearer ${getLoginInfo()?.token}`
+        }
+      });
+
+
+
+//read all contacts
+ url=https://fake-api-nkzv.onrender.com/api/v1/contacts
+ methode=get
+
+
+//create contacts
+  url=https://fake-api-nkzv.onrender.com/api/v1/contacts
+  methode=post
+  data={
+    fullName:"nitan",
+    address:"gagalphedi",
+    phoneNumber:9849468999,
+    email:"nitanthapa425@gmail.com"
+
+	}
+
+//read details
+  url=https://fake-api-nkzv.onrender.com/api/v1/contacts/${id}
+  methode=get
+
+
+// update details
+   url=https://fake-api-nkzv.onrender.com/api/v1/contacts/${id}
+   methode=patch
+    data={
+    fullName:"nitan",
+    address:"gagalphedi",
+    phoneNumber:9849468999,
+    email:"nitanthapa425@gmail.com"
+
+	}
+
+// delete details
+    url=https://fake-api-nkzv.onrender.com/api/v1/contacts/${id}
+   methode=delete
+
+
+
+day 9 
+//  make a contact form and hit api on Submit (create)
+//make a page to read all details (read all)
+
+
+
+//day 10
+//tell use await when you call async function
+//delete  on button click (delete using id)
+//JSON.stringify() and JSON.parse()=>string version of any 
+	// type of JSON.stringify is string
+	// JSON.stringify([1,2,3]) is '[1,2,3]'
+        // JSON.stringify("abc") is '"abc"'
+
+
+//useState advance
+
+// a page will render after executing all code
+const AdvanceuseState = () => {
+  let [count, setCount] = useState(0);
+
+  return (
+    <div>
+      {count}
+
+      <br></br>
+
+      <button
+        onClick={() => {
+          setCount((pre) => {
+            return pre + 1;
+          });
+          setCount((pre) => {
+            return pre + 1;
+          });
+          setCount((pre) => {
+            return pre + 1;
+          });
+        }}
+      >
+        change Count
+      </button>
+      <button
+        onClick={() => {
+          setCount((pre) => {
+            return count + 1;
+          });
+          setCount((pre) => {
+            return count + 1;
+          });
+          setCount((pre) => {
+            return count + 1;
+          });
+        }}
+      >
+        change Count
+      </button>
+      <button
+        onClick={() => {..
+          setCount(count + 1);
+          setCount(count + 1);
+          setCount(count + 1);
+        }}
+      >
+        change Count
+      </button>
+    </div>
+  );
+};
+
+export default AdvanceuseState;
+
+ 
+
+
+//useRef practice
+//use case
+//a)it is used to define variable (but when ref variable change the component will not render)
+const Nitan = () => {
+  let [count, setCount] = useState(0);
+  let preCount = useRef();
+
+  useEffect(() => {
+    preCount.current = count;
+  }, [count]);
+
+  // difference between normal variable and ref variable
+   // when a component is render a normal variable is recreated  but ref variable is not recreated  instead it  store previous value
+  // let preCount = "";
+
+  // useEffect(() => {
+  //   preCount = count;
+  // }, [count]);
+
+  return (
+    <div>
+      previous value is {preCount.current}
+      <br></br>
+      current value is {count}
+      <br></br>
+      <button
+        onClick={() => {
+          setCount(count + 1);
+        }}
+      >
+        {" "}
+        change count
+      </button>
+    </div>
+  );
+};
+	
+	  
+
+//b)it is use to access dom element 
+		eg 1 focus input on buttom click  inputRef.current.focus()
+		eg change background color of div on button click
+it has two part
+define ref
+attach ref in in those element which wants to be manipulated by other
+			
+//it is not recommended to use ref to change value of input element as it does not change the state value
+
+const Nitan = () => {
+  let inputRef = useRef();
+  let inputRef1 = useRef();
+
+  return (
+    <div>
+      <div ref={inputRef}>hello</div>
+
+      <input ref={inputRef1}></input>
+
+      <br></br>
+      <button
+        onClick={() => {
+          inputRef.current.style.backgroundColor = "red";
+        }}
+      >
+        change Background color
+      </button>
+      <br></br>
+
+      <button
+        onClick={() => {
+          inputRef1.current.focus();
+        }}
+      >
+        focus input
+      </button>
+    </div>
+  );
+};
+
+export default Nitan;
+
+
+Guess the output
+import React from "react"; 
+import { useEffect } from "react";
+import { useState } from "react";
+
+const Nitan = () => {
+  let [count, setCount] = useState(0);
+
+  // useEffect(() => {
+  //   setCount(count + 1);
+  // });
+
+  // useEffect(() => {
+  //   setCount(count + 1);
+  // }, []);
+  // useEffect(() => {
+  //   setCount(count + 1);
+  // }, [count]);
+
+  return <div>{count}</div>;
+};
+
+export default Nitan;
+
+
+
+Guess th output
+//for non primitive
+import React from "react";
+import { useEffect } from "react";
+import { useState } from "react";
+
+const Nitan = () => {
+  let [ar1, setAr1] = useState([1, 2, 3]);
+
+  // useEffect(() => {
+  //   setAr1([1, 2, 3]);
+  //   console.log("i am useEffect");
+  // });
+
+  // useEffect(() => {
+  //   setAr1([1, 2, 3]);
+  //   console.log("i am useEffect");
+  // }, []);
+
+  // useEffect(() => {
+  //   setAr1([1, 2, 3]);
+  //   console.log("i am useEffect");
+  // }, [ar1]);
+
+  useEffect(() => {
+    setAr1([1, 2, 3]);
+    console.log("i am useEffect");
+  }, [JSON.stringify(ar1)]);
+
+  console.log(" i am the comonent");
+
+  return <div>{ar1}</div>;
+};
+
+export default Nitan;
+
+
+
+
+day 11
+
+a) inside div 
+		boolean false and true are not shown
+		null and undefiend are not shown
+		[] are not shown if [1,2,3] it will show 123
+		we should not use {} (which is object ) inside  tag it will through error 
+			Error named (Objects are not valid as a React child)
+
+b) localstorage and session storage
+//Local storage is the browser's memory for a particular url
+//Tha data in a Local storage persist even when the session end (browser close )(tab close)
+session storage
+//session storage is the browser memory of particular url in particular tab(session)
+//data will persist  in a given session (ie data will removed when tab closes)
+
+c) how to add your project to gitlab
+
+d)send data from  child to parent
+	
+
+
+f) why cleanup function
+
+
+g) show password and hide password
+
+h) custom hookf
+	it is a function prefixed by use
+	the difference between normal  function and custom hook is we can use inbuilt hook in custom hook but we can not use inbuilt hook in function
+
+
+
+day 12
+use Reducer (dw12)
+1) part
+	another way to make variable
+******
+	  let reducer = (state,action) => {
+    return `${action}`;
+  };
+
+  let [state, dispatch] = useReducer(reducer, "nitan"); 
+******
+here state is varibale name
+"nitan" is initial value
+dispatch is a function  if dispatch is called reducer function gets executed
+dispatch("ram") here in reducer ,state is the current value and action is "ram"
+reducer is a function which must return another statevariable
+
+2) use useReducer for increment 
+	  let reducer = (state, action) => {
+    return state+1;
+  };
+  let [state, dispatch] = useReducer(reducer, 0); //0
+
+3) use  reducer for incremen, decrement
+4) component will render if dispatch is called
+5 can be used in from (recommended for non primitive data type for eg objecct array)
+
+
+//for state management
+// best for non primitive data type
+//component will render if dispatch is called (even value are same)
+
+let [state, dispatch]= useReducer(reducer, initialState)
+//reducer function (state, action)=>{....}   it will fire when dispatch is called like dispatch("ram") here "ram" is action
+
+**practice
+import React, { useReducer } from "react";
+
+const LearnUseReducer = () => {
+  // define variable using useReducer
+  //             1       {type:"increment"}
+  let reducer = (state, action) => {
+    if (action.type === "increment") {
+      return state + 1;
+    } else if (action.type === "decrement") {
+      return state - 1;
+    } else if (action.type === "reset") {
+      return 0;
+    }
+  };
+  let [count, dispatch] = useReducer(reducer, 0); //0//1//2
+  //   reducer function gets executed when dispatch is called
+  //   when reduce function is called page will render
+  // reducer function must return next state value
+  return (
+    <div>
+      {count}
+      <br></br>
+
+      <button
+        onClick={() => {
+          dispatch({ type: "increment" });
+        }}
+      >
+        Increment
+      </button>
+      <button
+        onClick={() => {
+          dispatch({ type: "decrement" });
+        }}
+      >
+        Decrement
+      </button>
+      <button
+        onClick={() => {
+          dispatch({ type: "reset" });
+        }}
+      >
+        Reset
+      </button>
+    </div>
+  );
+};
+
+export default LearnUseReducer;
+
+
+
+//useMemo and useCallback
+// they are used to improve application performance
+// they are memoization technique
+// they are used to stop unnecessary action, unnecessary function call during rendeing
+
+useMemo
+	firstName, lastName, count
+	stop child rendering
+	useMemo return value
+
+useCallback
+	not necessary to return value
+
+
+
+//useMemo
+    //use memo is use for perfromance optimization
+    //usememo will only called when c is changes
+    //it means suppose usememo takes 3mins to complete task
+    //here use memo is only called when c is chages
+    //if usemomo is not use then in every render 3 mins task is done
+    //but due to the use momo 3 mins task is done only when c is change
+let name=useMemo(()=>{
+    console.log("use memo hook is called")
+    return(c+1)
+    
+},[c])
+// usememo will call only if c is chages just like useeffect  thik usemeom type state
+console.log(name)
+//note if useMemo is not rerender it gives the previous value
+//use effect is run afte the return
+//but use memo  run befor the the return ie follow top to buttom
+
+//in useeffec the return inside useeffect have additional property like (it will call befor the other conten of useeffect and other...)
+//but the usememo just work as normal function top to buttom approach
+
+
+useMemo (dw12)
+for variable 
+for Component
+
+
+
+
+useContext
+//for global state management
+step
+create context(store)
+provide that context to the the component which required the context variable
+consume that variable using useContext
+
+
+day 13
+//Routing
+//react-router-dom
+Wrap whole component by <BrowserRouter>
+change url using <NavLink   it has to  props
+	 <NavLink to="/" style={{ marginLeft: "30px" }}>
+          Home
+        </NavLink>
+        <NavLink to="/about" style={{ marginLeft: "30px" }}>
+          About
+        </NavLink>
+
+difine component for each url
+	<Routes>
+          <Route path="/" element={<Home></Home>}></Route>
+          <Route path="/" element={<Contact></Contact>}></Route>
+        </Routes>
+
+Difference between a tag an <NavLink></NavLink>
+	{/* <a href="/about">click me</a> */}
+        {/* a tag refreshe whole page but NavLink only change rout (url) (ie it does not refresh whole page when route is change) */}
+ 
+What is url = route + query
+route = baseUrl + route params
+//route params
+//search params or query parameter
+
+Dynamic route params
+	 <Route
+          path="/contact/:id"
+          element={<LearnRouteParameter></LearnRouteParameter>}
+        ></Route>
+	 <Route
+          path="nitan/:id1/id2/:id3"
+          element={<LearnRoutePramster1></LearnRoutePramster1>}
+        ></Route>
+
+What if   boyt /contact/:id and /contact/a exist (more specific route will execute ie /contact/a will execute )
+	 <Route
+          path="/contact/a"
+          element={<LearnRouteParameter></LearnRouteParameter>}
+        ></Route>
+
+
+getting route params
+	 <Route
+          path="/contact/:id1/id/:id2"
+          element={<LearnToGetDynamicRoute></LearnToGetDynamicRoute>}
+        ></Route>
+ let params = useParams(); //it will give all dynamic params in the form of object eg {id:"1234"}
+
+
+//getting query params
+//how to add query parameter in rul  ..../a/b?name=nitan&age=24
+	both nitan and 24 is string & is seperator
+  let [searchParms] = useSearchParams();
+  let new1 = searchParms.get("name");
+
+
+Navigate
+onButton Click 
+	 let navitage = useNavigate();
+	   <button
+        onClick={() => {
+          // navigate("/contact");
+          navigate("/contact", { replace: true });
+        }}
+      >
+        change route to /contact
+      </button>
+Always use setState and navigate on button click or inside useEffect (never call directely)
+
+//difference between {replace:true} or false  (for back purpose used for login)
+	 
+
+
+with * (it will be called if route is other than defined route)
+    {/* if url is other than defined url the component of * will display */}
+//it has two case
+//either showing 404 page
+//or redirecting to homepage
+//Explain  <Navigate to="/"></Navigate>  when it is reached it will be redirected
+ <Route
+          path="*"
+          element={
+            //   <div>
+            //     i will be called if route is other than defined routes
+            //     <div>page is not found </div>
+            //     <div>404 page </div>
+
+            //   </div>
+            <Navigate to="/"></Navigate>
+            //   navigate is use to redirect
+          }
+        ></Route>
+
+
+
+// make a route using parent child realation
+//bikes  => read all blog  
+/bikes/:id => detail page
+/bikes/create  => create blog
+/bikes/update/:id => update page
+
+
+
+/products => read all products
+/products/:id => detail page
+/products/create => create products
+/products/update/:Id => products update
+
+
+
+/students => read all products
+/students/:id => detail page
+/students/create => create products
+/students/update/:Id => products update
+
+
+	
+
+
+
+
+Point to remember
+  // you can not use  react-route-dom hook in those file where rout is defined
+
+
+
+day 14
+	project setup
+
+
+
+day 15
+	make contact
+	detail page
+	update 
+	make common Component for update and create
+
+
+day 16
+	make useFetchHook
+
+
+
+Image Upload from forntend
+
+import axios from "axios";
+import React, { useState } from "react";
+
+const UploadImage = () => {
+  let [profileImage, setProfileImage] = useState("");
+
+  let handleFile = async (e) => {
+    // console.log("file");
+    const formData = new FormData();
+    // console.log(e.target.files);
+    let images = [...e.target.files];
+
+    images.forEach((file, index) => {
+      formData.append("files", file);
+    });
+
+    // console.log(formData);
+
+    try {
+      let result = await axios({
+        url: "http://localhost:8000/images",
+        method: "POST",
+        data: formData,
+        headers: {
+          "Content-Type": "multipart/form-data",
+        },
+      });
+      setProfileImage(result.data.result[0]);
+    } catch (error) {
+      console.log(error.message);
+    }
+  };
+
+  return (
+    <div>
+      <form>
+        <label>Files</label>
+        <input type="file"  multiple onChange={handleFile}></input>
+        {profileImage ? <img src={profileImage}></img> : null}
+      </form>
+    </div>
+  );
+};
+
+export default 
+
+
+
+SweatAleart (in simple
+import Swal from "sweetalert2";
+
+
+const App = () => {
+  const showAlert = async() => {
+   await Swal ({
+      title: "Confirmation",
+      text: "Are you sure you want to proceed?",
+      icon: "question",
+      showCancelButton: true,
+      confirmButtonText: "Ok",
+      cancelButtonText: "Cancel",
+    })
+   }
+if (result.isConfirmed)
+{
+//do code for ok click
+
+}
+
+
+
+  return (
+    <div>
+      <button onClick={showAlert}>Show Alert</button>
+    </div>
+  );
+};
+
+export default App;
+
+
+
+
+
+
+
+SweatAlert2 (Popup)
+// AlertComponent.jsx
+
+import Swal from "sweetalert2";
+
+
+
+
+const App = () => {
+  const showAlert = () => {
+    Swal.fire({
+      title: "Confirmation",
+      text: "Are you sure you want to proceed?",
+      icon: "question",
+      showCancelButton: true,
+      confirmButtonText: "Ok",
+      cancelButtonText: "Cancel",
+    }).then((result) => {
+      if (result.isConfirmed) {
+        // Handle the Ok button action here
+
+        Swal.fire({
+          title: "Confirmation",
+          text: "Are you sure you want to proceed?",
+          icon: "question",
+          showCancelButton: true,
+          confirmButtonText: "Ok",
+          cancelButtonText: "Cancel",
+        }).then((result) => {
+          if (result.isConfirmed) {
+            console.log("success");
+          }
+        });
+      } else if (result.isDismissed) {
+        // Handle the Cancel button action here
+        console.log("failure");
+        // Swal.fire("Cancelled", "You clicked Cancel!", "info");
+      }
+    });
+  };
+
+  return (
+    <div>
+      <button onClick={showAlert}>Show Alert</button>
+    </div>
+  );
+};
+
+export default App;
+
+
+
+
+
+
+
+pagnation
+pre 2 of 50 next
+	disabled if not previous
+	disabled if not next
+	increment by 1 on click of next and decrement by 1 on click of pre
+
+
+alert 
+         react-toastify
+		toast.success()
+		toast.error()
+		position:
+		
+	on Success
+	on failure
+
+
+pop up 
+	on delete
+	<Modal
+        isOpen={modalIsOpen}
+        // onAfterOpen={afterOpenModal}
+        onRequestClose={closeModal}
+        style={customStyles}
+        // contentLabel="Example Modal"
+      >
+
+
+date
+
+
+
+	
+
+	
+
+
+
+
+
+
+
+
+
+// project setup
+// .gitignore
+//nodemodule
+//package.json
+
+
+//useReducer to fetch api
+
+
+
+
+	
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+	
+
+
+
+
+
+
+
+		
+		
+		
+		
+
+
+
+
+		
+  
+Some Extra fact about react
+
+	inside div 
+		boolean false and true are not shown
+		null and undefiend are not shown
+		[] are not shown if [1,2,3] it will show 123
+		we should not use {} (which is object ) inside  tag it will through error 
+			Error named (Objects are not valid as a React child)
+
+
+
+
+
+Git 
+	add your folder(repo) to gitlab
+		in gitlab
+		click to create a project
+			give your porject name
+			click to public
+			click to creat project
+		in your folder
+			git init
+			make connection by copy past git remote add origin https://gitlab.com/nitanthapa425/dw-11-express.git
+		git add .
+		git commit -m "message"
+		git push origin Branch name
+			for mac and linux you have to add username and password
+			for this go to gitlab
+				click to profile Nitan thapa
+				user name is @.......  but copy withou @
+				for password click to edit profile
+				click to password and  add password like abc-1abc
+				note you can not push using main
+		click create merge
+		click merge
+		
+	change something 
+	git add .
+	git commit -m "..."
+	git push origin master
+
+
+	pull  
+	from first time
+	git clone link	
+	from second time
+	git pull origin main
+
+
+	Branch
+		what happen when branch is made
+		when to make branch
+		what is branch
+		how to make branch
+			git checkout -b branchName
+		how to see branch
+			git branch
+		how to switch branch
+			git checkout branchName
+
+	do git add and commit befor
+		pull,push, before making branch, switching branch,
+
+
+	push 
+	you must give permission to the user
+
+
+	resolving conflict
+		when you merge two branch you can get confilct  (but try to show from two different user)
+		accept current chage =>   means add your current branch code
+		accept incomming change => means add other branch code
+		accept both means add both branches code 
+	avoid confilict
+		always take a pull from main befor working
+	how to see the remote (connected repo) 
+		git remote -v
+	how to disconnect remote
+
+		git remote remove origin
+		or 
+			remove .git file  (.git file is hidden file)
+				for mac (type in terminal)
+					defaults write com.apple.finder AppleShowAllFiles YES
+					killall Finder
+
+	how to change private to public
+	setting => general => expand (visibility secniont )=> change => save
+	
+	how to delete 
+	setting => general => advance (expand) => delete (at bottom
+
+	
+		
+	.gitignore
+
+
+	
+	
+
+
+
+
+
+
+
+Git
+
+	get other repo
+		git clone link
+		go to the root directry 
+		npm i 
+		npm start
+
+	branch
+		Make barnch to make new feature
+		creating branch git checkout -b Branchname
+		checking branch git branch
+		delete branch=> git branch -d branchname
+		rename branch name=> git branc -M oldBranch newBranch
+                changing branch name => git branch -m newBranchName =>this command change the current branch name
+		git branch -a => it will show all branch list that is pushed in gitlab
+		switching branch git checkout Branch
+		
+		what happen when branch is made
+
+	// if you try to make new branch or make a push request or make a pull request
+	// first you have to add code to  the git 
+			ie perform git add . 
+				  git commit -m "..."
+		
+	
+	git(we can send code to gitlab usin git) and gitlab(website where code is store)
+	1) How to take code from git lab , pull gitlab code 
+		how to clone (clone means downloading whole folder, project) git clone link  One time
+		how to pull (pull means getting partial changes) git pull origin main
+
+	2) what is branch (just like folder) 
+		how to make branches
+		what happen when branches is made (all code is replicate)
+		how to check our branches
+		current branches
+
+        3) How do we work 
+		 we make main banches (which is the main code)
+		 first , or second, or third persion make merge request to main and the project manager merge  that
+	4 figure local computer , git , and gitlab
+
+		
+	5)push branch
+		git add .
+		git commit -m "message" (just like save)
+		git push origin branch name
+	make merge request to main
+
+	6)  you can remove a remote from a Git repository using the following steps	
+		git remote remove origin
+
+	8) to add your folder on gitlab
+		a) create black repo
+		b) link local folder to  gitlab repo
+		c) send code
+
+	9) to add other repo 
+
+	10 task 1
+		disconnect folder and repo
+			git remote remove origin
+			to check the remote git remote -v
+		make a new repo
+		add that folder to new repo
+
+	11 To avoid conflict 
+		always pull from main before working on  new feature
+
+	12 stash
+		it is done for incomplite task
+		git stash      it add the changes to the stash  (stash is the storage to store incomplete changes)
+		git stash pop  it take the latest stash(before pop you have to add and commit first 
+
+	13)
+		git add , commit must be done before pull, push, making new branch, switching new branch and stash pop
+
+        14)
+		cd means change directory
+	15)     in linux to see hidden file
+		use command ls -a
+
+	16)
+		file status (modified, untrack, staged, unchanged)
+		a)changed
+			=> file is not added  (not added and commited) 
+
+		b)staged 
+			=> staged means file is add in staged (but not commit)
+		symbol To know in changed and staged
+		        M=> modified (means the file is modified) (from previous commit)
+			U =>untrack file or new file        (means the new file is addedP (from previous commit)
+			D => delete  file is deleted
+                c)merge changes
+		     => file is on confilct
+
+
+
+	17)
+		changing branch name
+		git branc -M oldBranch newBranch
+
+	18)
+		merging two branch of you local repo
+		git merge BranchNameToBeMerge  (it mere teh branch to the curren branch)
+
+	19)
+		resolving conflict
+		when you merge two branch you can get confilct  (but try to show from two different user)
+		accept current chage =>   means add your current branch code
+		accept incomming change => means add other branch code
+		accept both means add both branches code 
+
+	20) go to the specific commit by removing all commit avove it
+	    lets assume you have commit like this
+		721950d (HEAD -> ram) add change 4
+		9690f2b add change 3
+		f94ba42 add change2
+		0f21fb9 add change1
+		aa93803 add a 
+
+	   if you perform git reset f94ba42 --hard
+	   then you will jup to the f94ba42 commit by removing 721... and 969   comit
+	   ie the output will be
+		f94ba42 (HEAD -> ram) add change2
+		0f21fb9 add change1
+		aa93803 add a
+
+       21) git revert commitId
+		always try revert the currentCommit 
+		it will create new commit which will contain data after delition of the changes in currentCommit
+		it will not removed the currentCommit
+	22) changing commit message
+		git rebase -i Head~1
+		then rename pick workd to reword
+		press ctr+c and type :wq   (it menas save and exit)
+		change commit message
+		press ctr+c and type :wq
+      23)
+		befor (push, pull, new branch, branch switch )  always do git add and commit 
+		
+                
+		
+
+
+	
+
+//rules while pushing code
+while pushing code
+git add . commit
+git pull
+   	if confilct does not occur just push that code
+	if conflict occur
+		resolve conflict	
+		git add . git commit 
+		git push origin Branch
+
+
+
+//while working
+take a pull
+ 	//if conflict does not occur  => work
+	// if conflict occur
+		//resolve conflict
+		//git add . git commit
+		 => work
+
+
+                 
+ 
+            
+
+	
+	
+
+										
+
+        
+		 
+	
+      
+		
+
+
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question that is left
+ make a function isNumber
+ make a function isString
+ define  array using destructuring and call them
+ define object using destructuring and call them
+ make a error  and handle it useing try catch
+	  let fun = () => {
+    let error = new Error("Error has occured");
+    throw error;
+  };
+
+  try {
+    console.log("ram");
+    fun();
+    console.log("shyam");
+  } catch (error) {
+    console.log("error has occured");
+  }
+
+
+
+
+Question related string
+ make a arrow function  that takes sentence as string and retrun the total number of charater present in that string
+ make a arrow function that takes input as string and return the trim version of string
+ make a arrow function that takes input as ("Bearer 1234") and  return "valid token" if given input starts with Bearer else return "invalid token"
+
+
+string methode that gets used
+string.length
+string.toUpperCase()
+string.toLowerCase()
+string.startsWith("ram")
+string.trim()
+string.includes("nitan)
+
+
+
+questin related to set
+remove the dublicate item from array
+	[1,2,3,4,5,4,2]
+	 the output is[1,2,3,4,5]
+
+
+
+Question related array
+ Write a JavaScript function to get the last element of an array
+ Make an array of numbers that are doubles of the first array eg input [1,2,3,4] output must be [2,4,6,8]
+ make a arrow function that will take a number and return you can enter room only if the enter number is less than 18 else you can not enter
+ make a arrow function that take input as array and return , output in ascneding order (edited) 
+ make a arrow function that take input as array and return , output in desending order (edited) 
+ make a arrow function that take input as [1,2,3] and return [1,8,3] here ar[1] is changed from 2 to 8 (edited) 
+ make a arrow function that take input as [1,2,3] , and return [1,2,3,4] by using push methode
+ make a arrow function that take input as "my name is nitan thapa" and product output as ["my","name","is","nitan","thapa"]
+ make a arrow function which takes input as [1,2,3] and produce output as "1,2,3"
+ make a arrow function that takes input as array of number and return the third largest number
+ make a function that take input as string(eg nitan) and produce output of array in the form ["N", "I", "T","A","N"]
+ make a arrow function that takes two input one is object {name:"nitan",isMarried:false,age:28} and another is some keys of that object ["name", "isMarried"],
+	now retrun those keys values which is other than second argument
+	in this case
+	input is {name:"nitan",isMarried:false,age:28}, ["name", "isMarried"]
+	the output must be {age:28}
+
+ make a function that takes one input as number and returns array format of that number
+       eg  convertToArray(4)  it must produce [1,2,3,4]
+        eg convertToArray(5) it must produce [1,2,3,4,5]
+make a arrow function that will return true if one of the element of array is nitan
+make a arrow function that will return true if all  element of array is nitan
+
+
+let files = [
+  {
+    fieldname: "fff",
+    originalname: "js.jpg",
+    encoding: "7bit",
+    mimetype: "image/jpeg",
+    destination: "./public",
+    filename: "1673334935126js.jpg",
+    path: "public\\1673334935126js.jpg",
+    size: 10222,
+  },
+  {
+    fieldname: "fff",
+    originalname: "houseOfJobBannerImage.png",
+    encoding: "7bit",
+    mimetype: "image/png",
+    destination: "./public",
+    filename: "1673334935126houseOfJobBannerImage.png",
+    path: "public\\1673334935126houseOfJobBannerImage.png",
+    size: 106821,
+  },
+];
+/* 
+[
+    "localhost:8000/1673334935126js.jpg",
+    "localhost:8000/1673334935126houseOfJobBannerImage.png" 
+]
+
+*/
+
+ let products = [
+  {
+    id: 1,
+    title: "Product 1",
+    category: "electronics",
+    price: 5000,
+    description: "This is description and Product 1",
+    discount: {
+      type: "other",
+    },
+  },
+  {
+    id: 2,
+    title: "Product 2",
+    category: "cloths",
+    price: 2000,
+    description: "This is description and Product 2",
+    discount: {
+      type: "a1",
+    },
+  },
+  {
+    id: 3,
+    title: "Product 3",
+    category: "electronics",
+    price: 3000,
+    description: "This is description and Product 3",
+    discount: {
+      type: "a2",
+    },
+  },
+];
+find the array of id ie  output must be [1,2,3]
+find the array of title ie output must be ["Product 1", "Product 2", "Product 3"]
+find the array of category
+find the array of type
+find the array of price where each price is multiplied by 3  output must be [ 15000,6000,9000]
+find those array whose price is >= 3000 => [
+  {
+    id: 1,
+    title: "Product 1",
+    category: "electronics",
+    price: 5000,
+    description: "This is description and Product 1",
+    discount: {
+      type: "other",
+    },
+  },
+  {
+    id: 3,
+    title: "Product 3",
+    category: "electronics",
+    price: 3000,
+    description: "This is description and Product 3",
+    discount: {
+      type: "a2",
+    },
+  },
+
+
+
+]
+// find those array of  title whose price is >= 3000=>["product 1",product 3]
+// find those array of title whose price does not equal to 5000 ==> ["product 2","product 3"]
+find those array of category whose price equal to 3000 ====> ["electronics"]
+
+find the list of category but the category must be unique
+      ie output must be ["electronics" , "cloath"]
+find the total price , total price is sum of  each price of obj element
+
+
+some every
+	 let inp = [18,20,21];  if all are greater or equal to 18 then  return true else return false
+		let inp = [18,20,21];  if one of the element is 18 then return true else return false
+                let inpu = ["nitan", "ram", "shyam"] if the given array contain "nitan" as element then return true else return false
+
+
+
+Question related object
+ define object with property  name, age, address(in object), favMovies(in Array)
+  	delete age from the object
+	add isMarried property the object
+	replace age with another
+ make a arrow function that takes input as {name:"nitan", loction:"gagalphedi", favouriteMovies:[GOT,hobbits]} and it reuturns string as "my name is nitan,from gagalphedi and my favourite movies is GOT,hobbits
+
+
+Question related spread operator
+maketwo variable which hold array data
+	make a third variable which hold data of both array
+	eg ar1=[1,2,3] ar2=[4,5,6]
+ 	then ar3 must be [1,2,3,4,5,6]
+
+Question related reduce methode
+using reduce methode find the product of all element  [1,2,3,4]   output must be  24
+using reduce methode find the summ of all element [1,2,3,4] output must be  10
+find those element whose lenght is the highest ["nitan","utshab","ram"]
+
+
+//Extra tough question
+ a)make a arrow function that takes input as string and return weather true if the given string is palindrom
+ palindrom string are those whose orginal and reverse are same eg
+ rar  is palindrom because the orginal and reverse are same
+ ram is not palindrom because the orginal and reverse are diffrent ie ram != mar
+ b)make a arrow function that takes input as string and return true if the given input is anagram else false
+   search (what is anagram string)
+ c) make a function that one  input as string and  return true if the string is either admin or superAdmin else return false
+	a) by using or method
+        b) by using includes methode
+ d) make a function that takes a sentence and return capitalized version of that sentence
+      eg eachWordCapital("my name is nitan thapa") the output must be "My Name Is Nitan Thapa" here note each word has first letter capital.
+ e) make a function that produce following  output ( ie perform international conversion)
+    eg groupDigital(1234567890.1234567)    must  return        1,234,567,890.1234
+          groupDigital(1234567890.1234)       must return        1,234,567,890.1234
+          groupDigital(12345.1234)       must return        12,345.1234 
+     
+
+
+Therory question
+a) write the behaviour of primitive and non primitive data (or explain pass by value or pass by refrence)
+b) explain why [1,2,3] is not equal to [1,2,3]  but 1 is equal to 1
+c) what is undefined and null
+	// undefine means variable is defined but not initialize
+	// null menas variable is defined and is initialized with empty(null)
+d) difference between let and const and var
+e) best way to name variable and rule of variable or function naming
+f) define callback
+
+
+
+
+More extra 
+1) make a perfect sum function that returns sum of two number
+         eg sum(1,2) must return 3
+         eg sum(012,2) must return 14
+2) make a function that takes a sentence and return the greatest(in length) palindrom string
+         eg  greatest("mam is beautiful and madam is fabulous but mom is the best) , it   must return  madam because madam is the palindrom string which has largest length than other palindrom 
+
+
+
+
+
+//React question
+ make a component that takes props as  productName, productPrice, prodictQuantity
+ make a class .box and give some properdy as color, background-color, height, width, and use that class
+ make a component that use map methode inside jsx
+make a component that  perfom following thing
+	make a state variable as name and initialized with initial value
+	make a state variable as age and initialized with initial value
+	make a state variable as address and initialized with initial value
+	make a button as Change Age when it is click change age variable
+	make a button as Change Name when it is click change name variable
+	make a button as Change Address when it is click change address variable
+ make a component that is responsible for
+	create a state varible  that takes input as object which hold information of productName, productPrice, productQuanty ie {productName:"", productPrice:"", productQuantity:""} and make 3 button to change productName, productPrice and productQuantity
+ make a component that use useState and useEffect Concept
+	make a state variable for title and initilized with title
+	make a button when a button is clicked it must change title and based on that title the ueffect fun must run
+	useEffect func is able to change document title
+
+
+ 
+ //form related question
+ make  a form with field name, age, email, password
+ make  form with field name,age,emil,gender
+ make a form with field
+	productName
+	profuctManagerEmail,
+	staffEmail,
+	password,
+	gender,
+	productManufactoreDate,
+	ManagerIsMarried,
+	ManagerSpouse,
+	productLocaiont,
+	productDescription,
+	productIsAvailable
+	at date use type = date and other things are same
+ make a form with inputs
+	email
+	phoneNumber,
+	password,
+	isMarried,
+	clothSize,
+	gender,
+	comment,
+	role(admin,superAdmin,customer,deliveryPerson--->select),
+	age (edited) 
+make a form with inputs productName, productPrice, productQuantity, productCategory(it must be select componetn with filed ["A","B","C","D","E"]) isAvailable
+ make a input and make a buttion , when butoon is clicked change the width of  Input
+
+
+Make a link with name
+	Home, Contact, About
+	when Home is clicked  it must change path to localhost:3000 and must show HomeComponent
+	when Contact is clicked it must change path to localhost:3000/contact and must show Contact Component
+	whenAbout is clicked it must change path to localhost:3000/about and must show About Component
+Make a link with name productDetails
+	When link is clicked it must change path to product/:id
+	and the path must give Component where the id is called
+give the proper example for queryString with (calling query parameter using useSearchParams
+At Contact page make a button which when clicked the path must changed to localhost:3000/about and make a button which  when clicked the backward path is called
+For Error Page navigate to home component
+
+make a route using nesiting route
+	a) localhost:3000/admin/products
+	b)localjhost:3000/admin/products/create
+	c)localhost:3000/admin/products/update
+	d)localhost:3000/customer/products/
+	e)localhost:3000/customer/products/create
+	f)localhost:3000/customer/products/update
+
+
+
+
+
+Node js
+make a crud on location with field
+	{
+	country:String,
+	province:String,
+	municipality:String,
+	ward:Number,
+	ExactLocation:String
+		}
+	note ExactLocation , mean the name of your village, or where you live
+	eg gagalphedi, Chabahil, etc 
+
+
+
+
+
+
+//status code 
+//2XX (For the request which is sucess)
+//200 is genereal and other (201,204 ) is specific success status code
+200 (for read) means ok ( just to say request was successfull if you dont know status for any success use 200 in general)
+201 (for created and update) means created successfully
+204 (mostly used for delete)(here we server dont give any informative data)
+//error
+//4XX client Error
+//5XX Server Error
+//4XX client Error(for the  Request that contain an error)
+//400 is genereal and other (401,402,404 ) is specific error status code
+400 in genereal
+401 (unauthorized), 403 (forbidden), 404 (not found), and so on all mean the client has to fix the problem on their side before trying again
+401 //Unauthorized ie (server need token but you did not pass any token or if token is expired)(server dont know who you are)
+403 //Forbidden(same as unauthorixed)  (server need admin  token but you pass user token)(server know who they are but they are not allowed)
+404 //api does not found or (resource is not allowed)  (user not found)
+409 // Conflict eg name already exist
+//5XX server Error
+500 //in general (database is broken or server is broken error in backend code)
+//for 500 or server encounter an error to full fill the request, suppose server need number  but you pass string while converting to numbr a error has incountered in server)
+
+
+
+
+//React topic to cover after completion
+opic to study after completion of react
+useContext
+useReducer
+useCallback
+useMemo
+7:24
+RTK or Redux for global state mange
+7:25
+For Form handling (use Formik)
+For validation use Yup
+7:25
+For Table use ReactTable package (edited) 
+7:26
+Try to use react-dropzone package for drag and drop file (edited) 
+7:26
+For text editor use Ck editor package
+7:27
+Try to use ReactSelect package
+7:27
+For popup or model use React model package
+7:29
+For steps use rc-steps package
+7:30
+for tabs use rc-tabs package
+7:30
+for tooltip use rc-tooltip
+7:30
+for csv(exel) use rect-csv package
+7:31
+to scroll to top use rect-scroll-to-top package
+7:31
+for debouncing use  use-debounce package
+7:33
+*************************************************************************
+for ui
+use taildindcss
+or material ui
+or ant design
+7:34
+*********************************************************************
+For expresss
+For validation use yup validation
+For pagination use mongoose-pagination
+For security purpose use helmet
+7:34
+{
+  "name": "house-of-job-fe",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src/**/*.js src/**/*.jsx",
+    "lint-fix": "eslint  src/**/*.js src/**/*.jsx",
+    "prepare": "husky install"
+  },
+  "dependencies": {
+    "@ckeditor/ckeditor5-build-classic": "^33.0.0",
+    "@ckeditor/ckeditor5-react": "^4.0.0",
+    "@heroicons/react": "^1.0.5",
+    "@pathofdev/react-tag-input": "^1.0.7",
+    "@reduxjs/toolkit": "^1.6.2",
+    "axios": "^0.26.0",
+    "axios-hooks": "^3.1.2",
+    "base64-img": "^1.0.4",
+    "convert": "^4.3.0",
+    "create-react-class": "^15.7.0",
+    "dayjs": "^1.11.3",
+    "dompurify": "^2.3.6",
+    "focus-formik-error": "^1.1.0",
+    "formik": "^2.2.9",
+    "formik-error-focus": "^2.0.0",
+    "he": "^1.2.0",
+    "html-react-parser": "^1.4.14",
+    "html2canvas": "^1.4.1",
+    "image-to-base64": "^2.2.0",
+    "install": "^0.13.0",
+    "jspdf": "^2.4.0",
+    "jspdf-autotable": "^3.5.23",
+    "lodash.isobject": "^3.0.2",
+    "moment": "^2.29.1",
+    "multi-range-slider-react": "^1.0.7",
+    "next": "^12.1.6",
+    "npm": "^8.3.2",
+    "rc-dropdown": "^3.3.2",
+    "rc-menu": "^9.3.2",
+    "rc-progress": "^3.2.4",
+    "rc-slider": "^9.7.5",
+    "rc-steps": "^3.6.0",
+    "rc-tabs": "^11.10.4",
+    "rc-tooltip": "^5.1.1",
+    "react": "^18.1.0",
+    "react-accessible-accordion": "^4.0.0",
+    "react-alice-carousel": "^2.5.1",
+    "react-async-select": "^0.2.6",
+    "react-collapse": "^5.1.1",
+    "react-cool-onclickoutside": "^1.7.0",
+    "react-csv": "^2.0.3",
+    "react-date-range": "^1.4.0",
+    "react-datepicker": "^4.3.0",
+    "react-dom": "^18.1.0",
+    "react-dropzone": "^11.4.2",
+    "react-facebook-login": "^4.1.1",
+    "react-hot-toast": "^2.2.0",
+    "react-image-gallery": "^1.2.7",
+    "react-infinite-scroll-component": "^6.1.0",
+    "react-lazy-load-image-component": "^1.5.1",
+    "react-medium-image-zoom": "^4.4.3",
+    "react-messenger-customer-chat": "^0.8.0",
+    "react-modal": "^3.14.4",
+    "react-multi-select-component": "^4.1.15",
+    "react-number-format": "^4.9.1",
+    "react-paginate": "^8.0.3",
+    "react-player": "^2.10.1",
+    "react-redux": "^7.2.6",
+    "react-scroll-to-top": "^3.0.0",
+    "react-select": "^5.2.1",
+    "react-share": "^4.4.0",
+    "react-slider": "^1.3.1",
+    "react-table": "^7.7.0",
+    "react-textarea-autosize": "^8.3.3",
+    "react-to-print": "^2.14.7",
+    "react-toast-notifications": "^2.5.1",
+    "tailwind": "^4.0.0",
+    "use-debounce": "^8.0.1",
+    "yup": "^0.32.11"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^15.0.0",
+    "@commitlint/config-conventional": "^15.0.0",
+    "@tailwindcss/forms": "^0.5.2",
+    "autoprefixer": "^10.4.7",
+    "eslint": "^7.23.0",
+    "eslint-config-next": "12.0.3",
+    "eslint-config-prettier": "^8.3.0",
+    "eslint-config-standard": "^16.0.3",
+    "eslint-plugin-import": "^2.25.2",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prettier": "^4.0.0",
+    "eslint-plugin-promise": "^5.1.1",
+    "eslint-plugin-react": "^7.26.1",
+    "husky": "^7.0.0",
+    "lint-staged": "^11.2.6",
+    "postcss": "^8.4.14",
+    "prettier": "^2.4.1",
+    "tailwindcss": "^3.0.24"
+  }
+}
+
+
+
+
+Basic of Html and css
+Main topic to cover in html and css
+************************basic of css
+pre tag (interview)
+cursor-pointer
+title attribute(intervew)
+difference between class and id(interview)
+hover, focus
+//iiice formula for sepecificity
+display inline block inlineblock, display
+margin padding,  , margin collapse
+difference between display none, opacity-0 and visibility none
+text-align
+overflow
+specificity rule
+design of ellipses(white-space, text-overflow
+absolute unit and relative units (px, %, vw, vh rem)
+11 min heigh max height
+calc
+import
+z-index
+Box model,box-sizing
+position
+*************************************advance
+before, after
+flex(bau)
+media query
+animation
+transition,
+transform
+selector (child selector, ..... not selector,... even odd selector)
+sass
+css variable
+linear gradient
+
+
+
+
+
+
+//key points
+Javascript always execute code from top to bottom
+undefined means a variable is defined but not initilized
+
+
+
+
+
+
+
+
+
+Begineer mistake
+1) miss of .js extension
+
+
+
+
+
+let ar1=[
+{
+name:"nitan"
+gender:"male"
+},
+{
+name:"sita"
+gender:"female"
+},
+{
+name:"hari"
+gender:"male"
+},
+{
+name:"gita"
+gender:"female"
+},
+{
+name:"utshab"
+gender:"other"
+},
+
+]
+
+
+output must {
+
+male:[
+
+{
+name:"nitan"
+gender:"male"
+},
+{
+name:"hari"
+gender:"male"
+}
+],
+female:[
+{
+name:"gita"
+gender:"female"
+},
+{
+name:"sita"
+gender:"female"
+}
+],
+other:[
+{
+name:"utshab"
+gender:"other"
+}
+],
+}
+
+
+{
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+count1= 2
+count2=101
+
+change count1
+
+change counnt2
+
+
+
+netlify.com 
+	make account (free account) (by google)
+
+	sites (add new site)
+
+code 	
+	create netlify.toml on root directory
+	 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      {genders.map((item, i) => (
+        <>
+          {/* { label: "Male", value: "male" }, */}
+          <label htmlFor={item.value}>{item.label}</label>
+          <input
+            checked={gender === item.value}
+            id={item.value}
+            type="radio"
+            value={item.value}
+            onChange={(e) => {
+              setGender(e.target.value);
+            }}
+          ></input>
+        </>
+      ))}
+
+
+
+
+
+
+
+
+
+
+
+
+//problem with solutin videos
+https://www.youtube.com/watch?v=1TXPzNLsmlM
+
+
+
+
+
+//create login, register, logout my-profile button
+
+//register
+
+//make a seperate file for getLoginInfo, setLoginInof, removeLoginInfo
+
+Login
+hit api => backend send respons in {user:{...}, token:"..."}=>store that token to localStorage(after stringify) =>once store redirect to "/admin"(show all admins)
+=> afte logged in hide login button 
+
+if user is logged in
+	if he try to get /login page redirect to loing dashboard
+
+
+//readAllAdmin /my-profile
+hit api with token=>//if failed to fetch data due to token => remove the loginInfo from localStorage => redirect to login page(if status code is 401)
+show readAllAdmin button if loggend in
+hide readAllAdmin button if not logged in
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+Logout
+hit api to logout
+pass token through Bearer token
+removethe token from localStorage
+redirec to login page
+hide logout if the using is not logged in
+
+
+show only if login
+readAllAdmin
+my-profile
+logout-option
+
+
+
+//my-profile
+// hit api 
+	or why dont you use the data from localStorage( yes, but it depends on data on localStorage if we have all data then we can use data from localStorage)
+
+
+
+
+//update-profile
+=>we do not updated email and password field in this section
+=>a admin can not change his role to superAdmin (if role is admin disabled  superAdmin option)
+//if failded to fetch data  (this is due to the invalid token then)=> redirect to login page(if status code is 401)
+//if failded to upsate data  (this is due to the invalid token then)=> redirect to login page(if status code is 401)
+//show if logged in
+//hide if not logged in
+
+
+
+
+
+//change password (for logged in user)
+	it has old password
+	and new password
+
+
+
+// forgot password
+
+
+//delete admin and superAdmin
+	from backend side
+		//only superAdmin can delete admins
+		//one superAdmin can not delete himself
+
+
+
+//Effor while login
+	a) while you check weather the token is valid or not
+		Bearer null  it will gives error like jwt malformed
+		so do       headers: { Authorization: `Bearer ${getLoginInfo()?.token || ""}` },
+
+
+
+
+
+//forgot password or resetpassword (user does not logged in)
+	send email (for forgot password)
+	we check weather that email exist or not in our database
+	if does not exist we send error 
+	else
+		we generate token (add _id and role information just like generatin other)(token will expire in few minutes)
+		we send email with that token
+			person click on that email
+			add new password with token
+			send ()
+
+
+Forgt reset password
+update password
+delete admin (only by superAdmin) (hide delete button for himself)
+view admin details
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+//backend
+//send constand responce for getall and get details (because we use same code fro getall and get useFetch) in frontend
+//after 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//error from backend
+
+invalid signature  meaning (wrong token)
+jwt malformed  meand wrong token format eg token = null or token=abcd etc
+
+
+
+
+
+
+
+
+
+
+
+
+
+//topic to learn
+remove token from database when token gets expire
+
+
+
+
+
+
+
+
+
+
+
+
+
+//express with node
+
+ 
+day 1
+	backend takes request from fronted and gives respose according to request
+	//what do you mean by defining api
+it means in backend we defined task for each request known as defining api
+
+	a) basic setupt
+			 npm init -y   to get package .json  
+			 npm i --save-dev nodemon     to run node project
+			package.json(it contain the information of package that need to be install to run our project)
+			explain json format
+
+		install express (npm i express)
+			 add "type": "module", at package.json
+			add (script) "start":"nodemon index.js"  (if nodemon is not in your system then npm install --save-dev nodemon)
+		make index.js file
+		
+			make expressApp by app =express()
+			configure port to that app  app.listen(port, ()=>{console.log('app is listeing at port ${port}')})
+			error:
+				you can change port if it does not run in your system
+			explain console will appear at termainal	
+		run expressApp
+
+	b) Basic of routing(inbuilt feature in expressjs)  import 
+		import {Router} from "express"
+		i)  make api
+			make a simple route in one folder(let firstRouter = Router()) and use it in index.js file (app.use("/",firstRouter))
+			url=localhost:8000,post at response "home post"
+			url=localhost:8000,get at response "home get"
+			url=localhost:8000,patch at response "home patch"
+			url=localhost:8000,delete at response "home delete"
+
+			url=localhost:8000/name,post at response "name post"
+			url=localhost:8000/name,get at response "name get"
+			url=localhost:8000/name,patch at response "name patch"
+			url=localhost:8000/name,delete at response "name delete"
+
+
+			classwork
+                        url=localhost:8000/bikes,post at response "bike post"
+			url=localhost:8000/bikes,get at response "bike get"
+			url=localhost:8000/bikes,patch at response "bike patch"
+			url=localhost:8000/bikes,delete at response "bike delete"
+
+
+
+			url=localhost:8000/trainees,post at response {success:true, message:"trainees created successfully"}
+			url=localhost:8000/trainees,get at response {success:true, message:"trainees read successfully"}
+			url=localhost:8000/trainees,patch at response {success:true, message:"trainees updated successfully"}
+			url=localhost:8000/trainees,delete at response {success:true, message:"trainees deleted successfully"}
+
+
+			url=localhost:8000/schools,post at response {success:true, message:"school created successfully"}
+			url=localhost:8000/schools,get at response {success:true, message:"school read successfully"}
+			url=localhost:8000/schools,patch at response {success:true, message:"school updated successfully"}
+			url=localhost:8000/schools,delete at response {success:true, message:"school deletedsuccessfully"}
+
+
+			url=localhost:8000/vehicles,post at response {success:true, message:"vehicles created successfully"}
+			url=localhost:8000/vehicles,get at response {success:true, message:"vehicles read successfully"}
+			url=localhost:8000/vehicles,patch at response {success:true, message:"vehicles updated successfully"}
+			url=localhost:8000/vehicles,delete at response {success:true, message:"vehicles deletedsuccessfully"}
+
+			mistakes
+			while import use .js
+			while sending data from postman always use body=>raw=> json   
+
+		ii) postman setup
+			how to hit api from postman
+			
+
+		iii) explain flow from index to firstRouter
+			app.use("/",firstRouter)=>home is the main route for firstRouter
+			app.use("/admin",firstRouter)  => /admin is the main route for firstRouter
+			app.use("/admin/name",firstRouter) =>/admin/name is the main route for firstRouter
+
+		iv make another Router and use it in app
+			app.use("/room",secondRouter)
+
+			homework 
+				app.use("/third",thirdRouter)
+		
+		v hit api and explain flow from indexjs to route
+			// use the concept of ctr+E and ctr+D
+			// make a url variable and call that variable (recommendte to make at global)
+
+
+
+day 2 		
+		vi pass data from  postman
+			error while sending data
+				not using double quotes at last		
+				using , at last
+		vii recommend use post or patch if you send data from body
+			
+		vii get body data 
+				from req.body
+				to get data req.body you must configure (at app.js)
+					app.use(json()); //it is used to get json data put this code at top so that all rouer can use req.body
+						why we must put  app.use(json()) at first
+		viii get dynamic params 
+				from req.params
+		ix get query 
+				from req.query
+
+		x can we send two repsonse for single request
+				no it will give error(and it is the beginer mistake)
+				for one request there is only one response
+				error message , "Cannot set headers after they are sent to the client"
+
+					get(
+    						(req, res, next) => {
+      						res.json("nitan thapa");
+      						res.json("aaa");
+    					   },)
+
+
+day 3
+		
+		middleware
+			a)middleware is just a function which has req,res,next( no need to used next())
+				we must use next() to hit another middleware
+			b) what is next when next() is called it pass control to the next middleware
+
+			b) can we use next after we sedn respnose?
+					Yes but you should not send another response
+					get(
+   					 (req, res, next) => {
+      						console.log(" i am middle ware because i have used next()");
+      						res.json("nitan thapa");
+      						next();
+    								},
+    					(req, res) => {
+      					console.log("nitn");
+    							}
+ 							 )
+			
+			c) types of middleware
+				i) normal middleware 	middleware will execute if next() is triggered
+                                           1) route -level-middleware (is used in those file where route is defined)
+					    is use for specific route (but application and error middleware will be used for all route)
+					   2) application -level-middleware (is used in index.js)=> at main file
+					
+							app.use((req, res) => {
+  							console.log("i am application middleware");
+ 							 next()    
+								});
+
+				    	   ******* show the chain of middleware ( from index to route file and again back to index js) (combination of both route and applocation middleware)
+					lets suppose we have given middleware while hitting (/admin methode get) api)	
+						m1->m2->m3-m4
+						m2 will be run if m1 pass control to m2 by hitting next() and show on
+
+
+				
+
+				iii) error-handling middleware   middleware will execute if next(a) is tiggred
+						a)all middleware will be triggered if next() is called
+						  but error-handleing middleware will trigger if next is called with a argument eg next("something") generally error is passed as argument next(error)
+						b) they are designed to handle error
+						c) it is recommendtd to use this middleware at last
+							app.use(err, req, res, next)=> {
+  								// Handle the error and send an appropriate response
+								});
+						it has also
+								app middleware
+								route middleware
+		conclusions
+         
+//middleware
+//normal middleware (req,res,next)=> {}  => to trigger we have call next()
+//error middleware  (err,req,res,next)=>{} =>  to trigger we have to call next(variable) //or it will occur if error is occurred
+// a normal middleware can trigger normal middleware as well as error middleware
+// a error middleware can trigger normal middleware as will as error middleware
+
+//each api must have response
+  // and api must send only one request
+
+// we have two middleware
+// route middleware
+// application middleware
+//when you hit api first a program will start form index and ends with index
+
+
+(req,res,next)=>{}
+
+normal middleware will triggered whend next()
+
+normal middleware is further divided into two part
+app  => it is defined in main file   (it can be used by any route)
+route => it is defined in route file ( can only used by specific route)
+
+//note if you dont have application middleware (not needed)
+// in route middleweware first normal middleware will execute
+//in route middleware you should not triggere error middleware at last
+
+
+// error middlware
+
+(error, req,res,next)=>{}
+
+ error middleware will triggered whend next("someting")  next with only one parameter is called
+error middleware is further divided into two part
+app  => it is defined in main file   (it can be used by any route)
+route => it is defined in route file ( can only used by specific route)
+
+
+
+                controller
+				controller are those middleware which doesnot use next()
+
+
+		statusCode
+			i The statusCode property is used to indicate the success or failure of the request
+			for success 2xx
+				200 (its ok general)
+				201 ( created and updated)
+				204 ( for delete)  (if we use 204 we are not able to send message with response thus 200 is best)
+
+			For error 
+				4XX (client error) (error can be controlled from client side)
+					400 (error has occured (in general)
+					401 for unAuthorized
+					409 fro conflice for eg duplicate email
+					403 for Forbidden
+					404 route not found, or user not found, simply (resource not found)
+		                5XX (server error ) (error can be controlled from client side)
+					(due to server down, database down, or backend error)	
+
+
+
+day 4
+	
+	     mongodb 
+			i) setup
+				install mongodb https://www.mongodb.com/try/download/community	
+				choose complete instead of custum
+				install mongodb compass (edited)
+				mpm i mongoose		
+			
+			ii) connect mongodb database mongoose.connect(port)  (import mongoose from "mongoose") if not connected let dbPort="mongodb://0.0.0.0:27017";
+				if unable to connect then search services then search mongodb then start the mongodb app
+				for mac use brew services start mongodb-community   
+				make a seperate folder to connect mongodb
+				since mongoose.connect() is promises handle with async await and .then() and .catch() methode
+
+
+			lets assume you have to save this kind of data to the database
+in mongo db we store data in the from of array of object
+
+Student =[
+{name:"nitan",age:29, isMarried:false},
+{name:"ram",age:30, isMarried:true},
+{name:"hari",age:31, isMarried:false},
+];
+
+
+//befor adding student data to database
+//first you have to define structure of student
+
+
+//define array => model
+name
+object
+
+//define object  =>Schema
+
+
+Teacher=[
+{name:"nitan",address:"gagalphedi"},
+{name:"ram",address:"gokerna"},
+
+];
+
+
+
+
+
+
+
+
+
+
+
+
+
+//define array(model)
+// name, object
+
+//define object(Schema)
+
+
+//it has two thing one is array and other is objects 
+first define object then array
+
+			
+			************************initially dont use document and collection terms instead use (array , object)
+                                
+			
+
+			iii make schema  ,import { Schema } from "mongoose";
+				defining content of object(make schema)
+				let detailSchema({})(use name, age, isMarried)
+					let detailSchema= Schema({
+  								name: {
+    							        type: String,
+  								    },
+								    ...............});
+
+			iv make model   , import { model } from "mongoose";
+				define content of  array
+				model is array of object so to make model first you must define schema (model)
+				let User= model("User", userSchema);
+					array has name and object
+					recommended to use singular name for collection name ( must )
+					recommend to use same name fro Model and Collection
+
+
+*******
+schema is used at model
+model is used for curd operation
+
+	schema
+	 i) name field is required means  (required has higher priority than other validation it means it execute first)
+		name field must be present
+		it should not be empty ("")
+		but if the required field is number  or boolean .. empty is allowed (ie only empty string is not allowed)
+
+		
+		
+
+
+Only do create from index the complet whole form postmain , follow structurn structure the run other.....
+
+			v)creating Document of Collection(Model) (User.create(data))
+					let createUser = () => {},  first do it fromindex then use postman explaint add that function to controller
+
+//why single model file and multiple schema file
+//make model and schema of
+//teacher=> with field name, age, isMarried, subject
+//book=> name, author ,price, isAvailable
+//trainee=> name, class, facaulty
+//college=>  name, location, 
+//classRoom=> , name, numberofBench, hasTv
+//department=> name, hod, totalmember
+
+
+
+//Error to know
+// .js missing
+// express , Schema , model (module not found) (at import)
+// name,(name is not defined)  it means variable is not defined 
+//connect ECONNREFUSED 0.0.0.0:27017 it means (connect in mongodb does not works) (or may be not run)
+
+
+
+
+
+
+
+make a api for teacher
+//localhost:8000/teachers
+// method  post
+
+//localhost:8000/teachers
+// method get
+
+
+	
+
+
+
+day 5 
+                        vii) create document of collection using postman with proper structure
+					make successResponse folder in hlper => {success:true, message:"....", data:{}}
+					make errorResponse folder in helper
+
+
+					
+
+
+			viii)Read  Document of Collection(Model) (User.find({}), User.findById(id))
+		        ix)Update Document of Collection(Model) (User.findByIdAndUpdate(id,data))   do this later=>(findByIdAndUpdate(id, data, { new: true });)
+				
+			x)Delete Document of Collection(Model) (findByIdAndDelete(id))
+			xi) connect all crud through routing
+
+//  timestamps*****************************
+
+  {
+   timestamps: true,
+  }
+
+
+
+day 6
+			Error handling
+				make error handling middleware with passing status code 
+				implement in create user
+
+			remove all try catch wrapper and replace it import expressAsyncHandler from "express-async-handler";
+					expressAsyncHandler (fun) 
+					the fun must be async function
+					if any error  occur in fun then it will  call with next(error)
+					throw manual error in fun (explain it will call next(error))
+                       
+day 7
+Data type in mongodb
+String
+Number
+Boolean
+Date
+We don't have type = Email in mongodb (query)
+
+
+How to define schema
+  for data "..."  {type:String}
+  for  10   {type:Number}
+ for data false { type: Boolean}
+  for data 2023-10-21 {type: Date}
+
+		for [] use [] defined for one element it will work to other
+		for {} use {}
+
+//Defining schema
+  suppose you have data in this format 
+//make a schema of Trainee
+
+// String, Number, Boolean, Date
+
+{
+    "name": "c",
+    "password":"Password@123",
+    "phoneNumber": 1111111111,
+    "roll": 2,
+    "isMarried": false,
+    "spouseName": "lkjl",
+    "email": "abc@gmai",
+    "gender": "male",
+    "dob": "2019-2-2",
+    "location": {
+        "country": "nepal",
+        "exactLocation": "gagalphedi"
+    },
+    "favTeacher": [
+        "a",
+        "b",
+        "c",
+        "nitan"
+    ],
+
+
+
+    "favSubject": [
+        {
+            "bookName": "javascript",
+            "bookAuthor": "nitan"
+        },
+        {
+            "bookName": "b",
+            "bookAuthor": "b"
+        }
+    ]
+}
+
+
+find({})
+
+find({name:"nitan"})
+
+find ({age:29})
+
+find ({age:"29"})
+
+find({isMarried:true})
+
+find({isMarreid:"true"})
+
+find({name:"nitan",age:29})
+
+find({name:"nitan",age:29, isMarried:"true"})
+
+
+find({age:20})
+find({age:{$gt:20}})
+find({age:{$gte:20}})
+find({age:{$lt:20}})
+find({age:{$lte:20}})
+find({age:{$ne:20}})
+find({age:{$gte:20,$lte:30})
+
+find({age:{$in:[26,27, 22]}})
+find({age:{$nin:[26,27, 22]}})
+
+
+
+
+find({
+$and:[
+{name:"nitan"},
+{age:27}
+]
+})
+
+find({
+$and:[
+{name:"nitan"},
+{age:29}
+]
+})
+
+find({
+$and:[
+{name:"nitan"},
+{isMarried:false, age:29}
+]
+})
+
+
+
+find({
+$and:[
+{age:{$gte:25}},
+{age:{$lte:30}}
+
+,
+]
+})
+
+
+find({
+$and:[
+{age:29},
+{age:22}
+,
+]
+})
+
+
+
+find({
+$or:[
+{age:40},
+{age:22}
+,
+]
+})
+
+
+
+find({
+$or:[
+{age:29,name:"nitan"},
+{age:30,name:"nitan"},
+{name:"chimmi",age:15}
+]
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**********************************  note we can find , select , sort  according to  the field (so what are the field here)
+field are  name, age, password , phoneNumber ,roll, isMarried, spouseName, email, gender, dob,
+		location, "location.country" , "location.exactLocation" 
+		favTeacher
+		favSubject,   "favSubject.bookName", "favSubject.bookAuther"
+make a schema for the above data
+
+  i) we can manipulate the data in schema 
+		{
+		default: new Date(), //if field is not passed then use default value (if field is empty  it will takes empty value) (point to note while update)
+			
+		lowercase:true,
+		uppercase:true,
+		trim:trues
+		unique: true,
+				once a database created it list the unique field , it will not removed by commenting unique property in schmea
+				to remove unique propery you must delete from database itself.
+				if you do so always restart your server.  
+//note don't do unique:[true,"....."]
+		}
+
+
+
+
+
+
+  ii) we can do validation in schema (it is execute always at last)
+		we have two validation
+		  	i) inbuilt validation
+			ii) custom validation
+		
+
+*********************************inbuilt validation ****************************************************
+{
+required: [true, "name field is required"], //throw message if not passed
+minLength: [3, "name field must be at least 3 character long "], => it is for string data
+maxLength: [100, "name field must be at most 100 character"],  => it is fro string data
+min: [3, "age field must be at least 3"],
+max: [100, "age field must be at most 100"],
+
+//for required you can do like this
+required:[()=>{ return true}, "name field is required"]  //the function must return either true or false
+		name field is required means  (required has higher priority than other validation it means it execute first)
+		name field must be present
+		it should not be empty ("")
+		but if the required field is number  or boolean .. empty is allowed (ie only empty string is not allowed)
+
+}
+
+
+//fixed value are called enum eg gender, country,week, month
+ enum: {
+        values: ["male", "female", "other"],
+        message: (notEnum) => {
+          return `${notEnum.value} is not enum`;
+        },
+      },
+		
+
+
+
+
+
+*****************************custum validation **********************************************************
+  // imp validaate functin only run if phonenumber field is passed
+
+a) throw error if age equal to 30
+b) throw error if phoneNumber is
+c) make spouse name required only if isMarried is true 
+validate:(value)=>{
+
+if(value===30)
+{
+throw new Error("age cannot be 30)
+}
+}
+
+
+      //if phoneNumber=9849468999 validate will run
+      //if phoneNumber=""  validate will run
+      //if phoneNumberis not passed  validate function  will not run
+      validate: (value) => {
+        let numString = String(value);
+        let numStringLen = numString.length;
+
+        if (numStringLen !==10) {
+          throw new Error("phone number must be of length 10");
+        }
+      },
+
+
+//or for 10 digits
+min:1000000000
+max:9999999999
+
+
+
+
+
+
+
+
+}
+
+
+
+//Advance Schema validation if possible
+{
+
+ spouseName: {
+    type: String,
+    required: [
+      function () {
+        if (this.isMarried) {
+          return true;
+        } else {
+          this.spouseName = "";
+          return false;
+        }
+      },
+      "spouseName is required",
+    ],
+  },
+
+{ 
+
+( default, trim , lowercase, validation(required, string(minLength, maxLength) , number(min, max) ,customValidation), validation of enum )
+
+
+
+//regex validation
+		//defining regex means defining pattern of string
+		let regex =/.../ (regex is always wrapped with //)
+
+
+/....../.test("nitanthapa425@gmail.com")
+
+		regex.test(abcd)  => it return true or false 
+			example
+			only Alphabet  =>^[a-zA-Z]+$	  eg name, surName
+			only alphabet and space => ^[a-zA-Z ]+$
+			only aplpabet, space, and number  =>  ^[a-zA-Z 0-9]+$
+			
+		        onlynumber =>/^\d+$/                       eg phonenumber, age
+			email => /(?:[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*|"(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21\x23-\x5b\x5d-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])*")@(?:(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?|\[(?:(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9]))\.){3}(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9])|[a-z0-9-]*[a-z0-9]:(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21-\x5a\x53-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])+)\])/
+				must have @, must have . must have ....
+
+			search like 
+					regex for  password , must have one capital , one small min 8 charactro max 15 character must have one spetial charactor
+			password => "^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,10}$"
+					must have minimum 8 characters	
+						  maximum 10
+						  at least one uppercase
+						  at least one lowercase
+						   at least one number
+                                                  at least one special character
+
+
+		//to check regex use
+			regexr.com 
+			go to tests
+						 
+				   
+
+
+day 8 
+
+//************************************Query
+
+***
+
+// for normal searching
+[
+    {name:"nitan",age:29, isMarried:false},
+    {name:"sandip",age:25, isMarried:false},
+    {name:"nitan",age:26, isMarried:true},
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+    {name:"shidhant",age:16, isMarried:false},
+    {name:"kriston",age:22, isMarried:false},
+]
+
+
+
+find({name:"nitan"})
+find({name:"nitan",age:29})
+find({age:27})
+find({age:"27"})
+find({age:22, isMarried:"false"})
+in searching type does not matter
+
+find({age:25})
+find({age:{$gt:25}})
+find({age:{$gte:25}})
+find({age:{$lt:25}})
+find({age:{$lte:25}})
+find({name:{$ne:"nitan"}})
+
+task 1
+find age between 15 to 17
+find({age:{$get:15, $lte:17}})
+
+finding those whose name is nitan , ram , hari
+find({name:{$in:["nitan","ram","hari"]}})
+find({name:{$nin:["nitan","ram","hari"]}})
+
+$or
+$and
+
+find({$or:[{name:"nitan"}, {name:"kriston"}]})
+find({$or:[{name:"nitan", age:29}, {name:"kriston"}]})
+
+find({$or:[{name:"nitan"}, {age:29}]})
+find({$and:[{name:"nitan"}, {age:29}]})
+
+
+//for  regex searchin
+// [
+//    {name:"ni1t",age:29, isMarried:false},
+//     {name:"sand2inip",age:25, isMarried:false},
+//     {name:"ni",age:26, isMarried:true},
+//     {name:"ris3hav",age:20, isMarried:false},
+//     *{name:"nitan",age:29, isMarried:true},
+//     {name:"chhimi",age:15, isMarried:true},
+//     *{name:"narendran",age:27, isMarried:false},
+//     *{name:"Nitan",age:16, isMarried:false},
+//     {name:"nitanthapa",age:22, isMarried:false},
+// ]
+ 
+
+find({name:"nitan"})//exact searching
+find({name:/nitan/})// regex searching => not exact searching
+find(name:/nitan/i)
+find(name:/ni/)
+find(name:/^ni/)
+find(name:/^ni/i)
+find(name:/n$/i)
+find(name:/^(?=.*[a-zA-Z])(?=.*\d).+/)
+
+find(name:/^(?=.*@)(?=.*_)|(?=.*_)(?=.*@)/)
+
+
+
+
+
+//for array and object searching
+[
+    //searching
+    //search according field
+  
+    {
+      name: "nitan",
+      location: {
+        country: "nepal",
+        exactLocation: "gagal",
+      },
+      favTeacher: ["bhishma", "nitan", "ram"],
+      favSubject: [
+        {
+          bookName: "C",
+          bookAuthor: "nitan",
+        },
+        {
+          bookName: "javascript",
+          bookAuthor: "nitan",
+        },
+      ],
+    },
+    {
+      name: "ram",
+      location: {
+        country: "china",
+        exactLocation: "sikhu",
+      },
+      favTeacher: ["hari", "nitan", "ram"],
+      favSubject: [
+        {
+          bookName: "C",
+          bookAuthor: "nitan",
+        },
+        {
+          bookName: "javascript",
+          bookAuthor: "nitan",
+        },
+      ],
+    },
+    {
+      name: "shyam",
+      location: {
+        country: "india",
+        exactLocation: "bihar",
+      },
+      favTeacher: ["niti", "nitan", "ram"],
+      favSubject: [
+        {
+          bookName: "C",
+          bookAuthor: "nitan",
+        },
+        {
+          bookName: "javascript",
+          bookAuthor: "nitan",
+        },
+      ],
+    },
+  ];
+  
+  //find({name:"nitan"})
+  // find({ "location.country": "nepal" });
+  // find({favTeacher:"bhishma"})
+  //find({"favSubject.bookAuthor":"nitan"})
+  
+
+  //find it determine which object to show or not
+  //select
+  //sort
+  //limit
+  //skip
+
+
+  //for sorting
+  [
+    {name:"ac",age:29, isMarried:false},
+    {name:"b",age:40, isMarried:false},
+    {name:"ab",age:50, isMarried:false},
+    {name:"ab",age:60, isMarried:false},
+    {name:"c",age:40, isMarried:false},
+  
+]
+//output
+[
+  {name:"ab",age:60, isMarried:false},
+  {name:"ab",age:50, isMarried:false},
+  {name:"ac",age:29, isMarried:false},
+  {name:"b",age:40, isMarried:false},
+  {name:"c",age:40, isMarried:false}, 
+
+]
+
+
+//number sorting work properly unlike javascript
+// find({}).sort("name")
+// find({}).sort("-name")
+// find({}).sort("name age")
+// find({}).sort("name -age")
+
+// //ascending sort  descending sort
+// 
+
+// find({}).sort("-name age")
+
+// find({}).sort("age -name")
+
+
+//skip
+[
+    {name:"nitan",age:29, isMarried:false},
+    {name:"sandip",age:25, isMarried:false},
+    {name:"nitan",age:26, isMarried:true},
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+    {name:"shidhant",age:16, isMarried:false},
+    {name:"kriston",age:22, isMarried:false},
+]
+
+//output
+[
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+    {name:"shidhant",age:16, isMarried:false},
+    {name:"kriston",age:22, isMarried:false},
+
+]
+
+find({}).skip("8")
+
+
+
+//limit
+[
+    {name:"nitan",age:29, isMarried:false},
+    {name:"sandip",age:25, isMarried:false},
+    {name:"nitan",age:26, isMarried:true},
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+    {name:"shidhant",age:16, isMarried:false},
+    {name:"kriston",age:22, isMarried:false},
+]
+
+//outptu
+[
+  {name:"nitan",age:29, isMarried:false},
+  {name:"sandip",age:25, isMarried:false},
+
+]
+
+find({}).limit("2")
+
+
+
+
+//skip and limit
+[
+    {name:"nitan",age:29, isMarried:false},
+    {name:"sandip",age:25, isMarried:false},
+    {name:"nitan",age:26, isMarried:true},
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+    {name:"shidhant",age:16, isMarried:false},
+    {name:"kriston",age:22, isMarried:false},
+]
+
+//output
+[
+  {name:"nitan",age:26, isMarried:true},
+    {name:"rishav",age:20, isMarried:false},
+    {name:"nitan",age:29, isMarried:true},
+    {name:"chhimi",age:15, isMarried:true},
+    {name:"narendra",age:27, isMarried:false},
+ 
+]
+
+
+
+find({}).limit("5").skip("2")
+
+//this order works
+//find , sort, select, skipt, limit
+
+
+
+***
+
+
+
+vvvimp in find (find document by field) method either gives
+	[] => if data is not finde (either form wrong query) 
+	[{}] => or gived data of object
+i)find({}) => find all object
+ii)find({name:"nitan"}) => The object  object which has name nitan
+iii)find({ name: "hari", age: 23 })=>find those object whose name is hari and age is 23
+ 		for number and boolean
+iv)find({name:25}) and find({name:"25"})   are same  because while serching we focus on value not type
+v)find({isMarried:false}) and find({isMarried:"false"})  are same
+vi)greater than,  greater or equal to,  find({age:{$gt:18}} , find({age:{$gte:18}}
+vii)equal to  not equal to find({age:{$ne:18}}
+viii)less than, less than or equal to find({age:{$lt:18}} , find({age:{$lte:18}}
+ix)include   find({name:{$in:["hari", "nitan"]}})   //it will give those object whose name includes either hari or nitan
+x)include   find({name:{$nin:["hari", "nitan"]}})   //it will give those object whose name does not includes either hari or nitan
+x)  $or and $and
+    or  =>  find({$or:[{name:"nitan", age:30},{name:"nitan",age:40}]})  => get the object if the object matches both case case1 and case2
+    and  => find($and: [{ age: { $gte: 18 } }, { age: { $lte: 25 } }])  => get the object only if it matches both case, case1 and case 2
+    and  => find($and: [{ age: 18 }, { age: 29}])  => ask does it produce and output (no)
+
+  
+xii) search at object field
+	find({ "location.country": "china" }) ************note use double quotes at "location.contry"
+
+
+xi) search at array field 
+	for array always assume single value
+	 if favTeacher = ["a","b","c"]    the assume like favTeacher="a" (now peforme find  at this field)
+
+   	find({ favTeacher: "nitan" })   //produce output if favTeacher contain "nitan"
+
+
+xii) search at array of object
+for array always assume single value
+suppose if field is   favSubject:[{bookName:"javascript",bookAuthor:"nitan"},{bookName:"b",bookAuthor:"b"}]
+assume like  favSubject:{bookName:javascript",bookAuther:"nitan"{
+	find({"favSubject.bookName":"javascript"})
+
+
+
+
+Quesion realated to search
+	
+//find the User whose age is between 20 24
+	using $gte and $lte
+//find those User whose include name as nitan ,ram
+//find those User which does not include name as nitan ,ram
+
+
+
+
+
+
+
+
+
+
+**********************************************
+//search with the field which is not present find{name:"nitan"} name field is not defined in schema  => it  will give []
+
+
+//day 9
+
+
+//differenct types of  searching
+i) exact searching  find ({name:"tan"})
+ii) regex searching find ({name:/tan/})(
+	=> regex is wrap with double slash
+        =>/nitan/ means search those object which contain nitan keyword
+	=> search is not exact search  produce output  if name has  tan at any place  (but tan must be consecutive)
+	=> find({name:/tan/i}) => i  means case insensitive
+	=> find({name:/^nit/)  =>  means start with nit
+ 	=> find({name:/tan$/}) => means it must ends with tan
+        => find({name:/^nitan$/}) => means it must start with nitan and ends with thapa
+	=> explore other regex form chat gpt
+    // ^ means starts with it must be placed at first
+    // $ means  ends with , it must be place at $  
+
+
+//search from internet
+    //find those name whose name whose contain atleast one @ and _
+    // let results = await Random.find({
+    //   name: /^(?=.*@)(?=.*_).*$/,
+    // });
+
+    // search those name which includes at least number and alphebet
+    // let results = await Random.find({
+    //   name: /^(?=.*[A-Za-z])(?=.*\d).+$/,
+    // });
+
+    //find those name whose name whose length is exactly 3
+    // let results = await Random.find({
+    //   name: /^\b\w{3}\b/,
+    // });
+
+    //find those name whose contain either nitan or ram
+    let results = await Random.find({
+      name: /\b(?:nitan|ram)\b/,
+    });
+
+
+
+
+//regex revision
+		//defining regex means defining pattern
+		//regex is used for validation
+		//regex is used for  searching
+
+
+
+// select , sort, skip, limit
+
+//select 
+//find has control over object ie it decide which object to show
+    //select has control over  field of object(or say keys values)
+//by default _id is given
+		select("")   //show all field
+		select("age") //only show age field
+		select("-password")
+		select("age -_id" )// show age filed and remove _id filed
+		***************************** 
+			select("age -name" )//it is recommended not to  use + and - simultaneously  (it is not recommended)
+			but you cand do -_id at any time
+
+
+		**********************
+		selecting object
+		select("location.country name")
+
+		**************************
+		selecting array of object
+		select ("favSubject.bookName name")
+
+
+
+//sort 
+
+User = [
+  { name: "f", age: 9, address: "gagal" },
+  { name: "b", age: 9, address: "sanagau" },
+  { name: "a", age: 2, address: "gagal" },
+  { name: "f", age: 3, address: "sankhu" },
+  { name: "b", age: 5, address: "sanagau" },
+  { name: "f", age: 1, address: "abc" },
+];
+.sort("name age")
+		//*********************sort method
+		//for number sorting the mongoose sort method work properly unlike js sort method
+	        sort("name")
+		sort("-name")
+		sort("age")
+		sort("name age")
+                *************************
+		sorting object
+		sort("location.country)
+//no sorting  for array (because we sort the documements)
+		
+
+
+//skip       
+		skip("3")  => recommended to use string insted of number
+		skip 3 document
+		
+		
+
+
+
+
+//limit 
+		limit("2")
+  		//limit tells the the number of object to show (from the top)
+
+		
+
+   		 // .limit="3" 
+			means there can be max "3" document
+
+//flow of find , select ...
+
+// note first find ,sort, select, then skip then limit
+
+//for searching 	find, select is used
+//for sorting           sort is used
+//for pagination        limit and sort is used          
+
+
+
+
+//day 10
+
+//ref
+
+
+// make a user
+	name
+	email
+	password
+	
+//make a product
+	name
+	price
+	quantity
+// make a review
+	userId => type sring => userId
+	productId =>type string 
+	description
+
+
+
+
+
+///ref
+	product 
+		reviews:[
+{
+type:Schema.ObjectId,
+ref:"Review" //Collection name
+}
+
+]
+	review 
+		productId:{
+				type:Schema.ObjectId
+				ref:"Product"
+
+				}
+
+   // ref is use to connect different collection
+      //in ref you have to understan two thing
+      //1) how to link(connect) two different collection (by using ref the ref must be from Model Name)
+	//while finding review use find.populate("productId") (populatin field)
+      //2) and how to populate
+        3) you can populate array of id alsow  
+			ie  find.populate("reviews")  
+			    find.populate("revies", "comment rating")
+					the second argument tell which to populate
+
+
+//hasing
+
+
+               hashing  
+			converting sensitive information (password) into another character for security purpose
+			npm i bcrypt(import bcrypt from "bcrypt"
+			generate hash code
+			 	let hashPassword=await bcrypt.hash(password,10)
+				10 means hash 2pow 10  times
+				as salt increase password will be more stronger but it will take more time to hash 
+				to check  use salkt 1000
+			
+			comparePassword	
+				compare password with hash passowrd
+				let isPasswordMatch= await bcrypt.compare(password, hashPassword)
+			
+				 return true if hashPassword is made from password else return false
+
+
+//day 11
+
+ //for empty
+find({})//means show all object
+select("")//means select all field
+sort("")//means no sorting
+limit("")//means no limit (thar why it show all data)
+skip("")//means no skip
+
+
+
+//finde select sort ,....(dynamically)
+//forntend give _pageSize and _pageNumber
+		for pagination
+			 limit = `${_pageSize}`;
+    			skip = `${(Number(_pageNumber) - 1) *  Number(_pageSize)}`;
+
+
+//jwt token    npm i jwt  import jwt from "jsonwebtoken";
+		generate token
+			let token =jwt.sign(infoObj, secretKey, {expiresIn: "356d"})
+			inforObj (you can use any data  ), can be any generally _id and role is used   let infoObj = { userId: user._id, role: user.role };
+			secretKey is any string
+			expiresIn: 365d or 365m  356h 365s  356y
+
+
+	         verifying token (authentication) if token is not valid then we send 401 status code (in this case you have to use try catch (though there is async handler) because you have to pass your own status code
+			let infoObj= jwt.verify(token, secretKey)  //will be verified if secretkey is used to make this token
+				//visualise what does getpale dai have( he only know secretkey ){he dont know  informatin, expiriesIN info and token )
+			 // jwt.verify checks,weather the token is made from secretkey
+  			//then it checks expiry date from token
+			
+			jwt.verify either give infoObj or give error
+
+		when does token will invalid
+		if secretkey is not matched
+		if token gets expired
+s
+		when does token is used
+		for login 
+		to hide data
+
+
+		demerits
+		Once token is made we can not expire it (it will expire only when its expiry time reach)
+
+
+
+
+
+
+day 12
+
+//regex searching
+//dot enve config
+
+         //configure dotenv
+	make .env at root folder (it should not be inside src general error)
+	npm i dotenv
+        config()   if you use process.env.... then you must config() at this place
+	how to define varialbe in .env
+			use uppercase convention
+			while giving value dont uses double quotes 
+			every thing is string at .env
+			
+	how to get .env variable
+		process.env.
+	add .env at .gitignore file
+	What we store at .env
+		password, secretKey => confidential information
+		port, baseUrl =>
+
+		
+		
+//pagaination
+	frontend give brake and page 
+	you have to give data according brake and page
+		skip = (Number(page) -1)* Number(brake)
+		limit= brake
+
+
+//points in .env
+// .env
+// always make .env file in root folder
+//all variable in .env are string
+// in .env we define  special variable (credential(email, password, secretkey) , port , links (database, http://localhost:8000))
+// variable name must be declare in upper case
+
+
+
+
+//day 13
+
+//file is not save at database  it is store in our server ( code)
+
+
+
+
+static folder 
+		every file must be  store inside static folder so that we could get file throw links
+	        how to make any folder as static	
+			app.use(express.static("./public")
+		how to get the file from static folder
+			through link  (baseUrl/file...)
+			since baseUrl can be change so it is good to store in variable (best to add baseUrl at .env)
+                 **************** we can access the file store in server  from link
+		in fronten ther is image take  and we have src insid src we give link
+		
+		we can make one or more static folder
+		we can open any img , pdf mp4..
+
+
+
+**************** we can access the file store in server  from link
+		 thus
+			postman send file
+			we store file in server
+			and we send link to the postman 
+				thus when frontend request
+						user information
+						we give all data with  link
+						from link we can see that fiel
+
+
+
+
+//how to pass file from postman
+	By using Form data
+		to send file you must use Form Data (you can not use json data to send file)
+		=>body => form-data
+
+
+
+
+//how to get Form data
+		to get json data you have to use app.use(json())
+		but to get Form data you must use multer middleware (you can not get req.body , if you haven't use multer middleware)
+
+///first copy past whole code related to multer and explain it later after its uses
+
+//lets disscuss for only single file
+post(upload.single("fieldName"), createFile)        => for single file  while  sending  you must use fieldName(any) as field for file
+
+at create file    
+		
+		we can get file information by using req.file and other information usein req.body
+                while creating it is recommended to only use file (not other data
+		at create file 
+				it must generate link (to access file)
+				genereate link and send to response
+
+
+//lets disscuss for  multiple file
+post(upload.array("fileTypes", 5), createFiles); 
+		 => for multiple file  while  sending  you must use fieldNames(any) as field for file   
+		 => 5 is the maximum number of file to store
+		 => you can get other information from req.body and files information from  req.files 
+createFiles 
+		 => since req.files is array of ..
+                 => you must convert to the array of link [link1, and link2 and link3 ...]
+		
+
+
+
+//make api for 
+	single file  /file/single,  post => save file to server => send link to postman
+	multile file /file/multiple post => save file to server => send  array of linkes to postman [link1, link2, link3]
+
+
+
+
+
+
+//how to save file to server
+
+
+
+
+teaching patterns
+//static folder=
+//question on js=
+//pass data from one middleware to another middleware
+//send file from postman
+//implement multer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	using multer package 
+		npm i multer  => import multer from "multer"
+		upload middleware (copy paste)
+			it has main three part
+			storage  (location and fileName)
+				=> where the file is store  => generally ./public   note . is the root directory
+				=> file name  => generally file name is make from the combination of date and its orginal name (to make unique file)
+			fileFilter 
+				 => give those extension which is allowed to our system
+				 =>we filter file according to extension
+			limit 
+				=> we filter according to size
+				=>1024 * 1024 * 2, //2Mb
+
+*************************copy past whole code
+// before working with multer first always make public folder(it is the common error that beginner does)
+//(public folder is where the file gets store)
+
+import multer from "multer";
+import path from "path";
+
+let limits = {
+  fileSize: 1024 * 1024 * 2, //2Mb
+  // the max file size (in bytes)
+  // 1kb equal to 1024
+};
+
+let storage = multer.diskStorage({
+  destination: (req, file, cb) => {
+    let staticFolder = "./public";
+
+    cb(null, staticFolder);
+
+    //vvvimp  ./means root (main) folder
+    // note you must make public  folder manually other it will through (error) like no such file or directory
+  },
+  //destination give the folder location where file is place
+
+  filename: (req, file, cb) => {
+    // any file has key and value
+    //key is called as fieldName, value is called as originalname
+    let fileName = Date.now() + file.originalname;
+    cb(null, fileName);
+  },
+  //filename give the name of file
+});
+
+let fileFilter = (req, file, cb) => {
+  let validExtensions = [
+     ".webp",
+    ".jpeg",
+    ".jpg",
+    ".JPG",
+    ".JPEG",
+    ".png",
+    ".svg",
+    ".doc",
+    ".pdf",
+    ".mp4",
+    ".PNG",
+  ];
+
+  let originalName = file.originalname;
+  let originalExtension = path.extname(originalName); //note path module is inbuilt module(package) of node js (ie no need to install path package)
+  let isValidExtension = validExtensions.includes(originalExtension);
+
+  if (isValidExtension) {
+    cb(null, true);
+    //true =>it means  pass such type of file
+    //note null represent error since there is no error thus error is null
+  } else {
+    cb(new Error("File is not supported"), false);
+
+    //false means don't pass such type of file
+  }
+};
+
+const upload = multer({
+  storage: storage, //we define the location in server where the file is store and control the fileName
+  fileFilter: fileFilter, //we filter (generally) according to extension
+  limits: limits, //we filter file according to its size
+});
+
+export default upload;
+
+
+
+
+// vvvvvvvvvvvvvvvimp
+//upload midddleware  does following thing
+// 1) upload single image if upload.single is used  or upload multiple image if upload.multiple is used
+//2) add body(to get req.body in file data you must use multer) and file(or files) to request ie you can get req.body and req.file
+//3 note req.file for upload.singe and req.files for upload.array
+//VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVIIIIIIMP
+//you must use upload middler to get form data.
+
+//in simpleword to use form data
+//  add expressApp.use(urlencoded({ extended: true }));  at index.js file
+//and use upload  middleware ( to get form data)
+
+//to use this middleware
+*************************
+
+//task
+make a apir localhost:8000/image method post 
+	    pass file to the field document
+
+
+
+
+
+
+
+
+
+
+
+Error
+	"message": "Malformed part header"
+it menas you have use enter at key filed in postman
+
+// let files = [
+//   {
+//     destination: "./public",
+//     filename: "abc.jpg",
+//   },
+//   {
+//     destination: "./public",
+//     filename: "nitan.jpg",
+//   },
+//   {
+//     destination: "./public",
+//     filename: "ram.jpg",
+//   },
+// ];
+
+
+// [
+//   "http://localhost:8000/abc.jpg",
+//   "http://localhost:8000/nitan.jpg",
+//   "http://localhost:8000/ram.jpg",
+// ]
+
+
+
+{
+  encoding: '7bit',
+  mimetype: 'image/jpeg',
+  destination: './public',
+  filename: '16872332007411686571687339-2FC330BB8C5C460689E2F0F36B09E03E.jpg',
+  path: 'public\\16872332007411686571687339-2FC330BB8C5C460689E2F0F36B09E03E.jpg',
+  size: 8168
+}
+
+
+
+
+
+
+
+
+day 15
+**********************//copy paste whole code
+
+
+
+
+********if send mail does not work  error *********
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0"  (use this commend at index.js file)
+
+import nodemailer from "nodemailer";
+// the main thing in this file is trasporterInfo and mailInfo
+//neglet other part
+
+//transporterInof gives form information while mailInof gives to info
+let transporterInfo = {
+  // host: emailHost,
+  host: "smtp.gmail.com",
+  // if from is gmail use gmail smtp
+  port: 587,
+  secure: false,
+
+
+
+  //   auth user and pass play the role from
+  auth: {
+    // note user and pass most be genuine
+    //it is the email through which email is send
+    user: "uniquekc425@gmail.com",
+    pass: "zxjclqgahrtxmjro",
+    // to send email form server first you have to =>
+    //use 2-step verification and generate app password
+    //instead of using your password use app password of gmail
+    //for this go to the => manage your account => security setting and=>enable 2-step verifiction =>(search app password) create app pssword (select other option)
+  },
+};
+
+export let sendEmail = async (mailInfo) => {
+  try {
+    let transporter = nodemailer.createTransport(transporterInfo); //transporter gives from information
+    let info = await transporter.sendMail(mailInfo);
+  } catch (error) {
+    console.log("error has occurred", error.message);
+  }
+};
+
+// How to call mail
+// await sendMail({
+// from: 'Unique <uniquekc425@gmail.com>',
+//   to: ["abc@gmail.com", "nitanthapa425@gmail.com"],
+//   subject: "My first system email",
+//   html: `<h1>Hello world</h1>`,
+// });
+
+// the from part is responsible  to show
+
+// if you want to attach file use below code
+
+//to sendMail just call
+// try {
+//   await sendMail({
+//     from: '"Fred Foo" <nitanthapa425@gmail.com>',
+//     to: ["nitanthapa123@gmail.com", "sandeshbca5@arunima.edu.np"],
+//     cc: ["ram@gmail.com"],
+//     bcc: ["hari@gmail.com"],
+////bcc is blind carbon copy
+//     attachments: [
+//   {
+//     filename: 'example.pdf', // Replace with your desired filename
+//     path: '/path/to/example.pdf' // Replace with the actual file path on your server
+//   }
+// ]
+//     subject: "this is subject",
+//     html: `<h1>Hello World<h1>`,
+//   });
+//   console.log("email is sent successfully");
+// } catch (error) {}
+
+// note from : is only  use to show the from information (ie not used to point the sender email sender email is point by the auth part)
+
+// point to note
+
+//   it is recommend to use  backtick
+
+// login
+//email
+//password => app password
+
+// to
+// subject
+//body
+
+
+
+
+
+
+
+
+
+
+//*****************************************************************************************
+await sendMail({
+from:'"Fred Foo" <nitanthapa425@gmail.com>'
+    to: [
+      "nitanthapa425@gmail.com",
+      "adhikariluffy20@gmail.com",
+      "hipakdev@gmail.com",
+    ],
+    subject: "this is subject",
+ attachments: [
+      {
+        filename: "example.png", // Replace with your desired filename (if our file is .jpg then it must be .jpg)
+        path: "./public/a.png", // Replace with the actual file path on your server . means root file (no need to be static)
+      },
+    ],
+    html: `<h1>Hello World<h1>`,
+  });
+
+
+
+
+//use 10minute mail to create account
+
+
+
+
+
+
+
+
+//day 16
+
+
+//create conlice
+//main has file check.js  it has only text
+	a	
+        b
+//userA  => pull from main
+	 => add d		
+                a
+		b
+		d
+
+ 
+//userB => pull from main
+	=> add e 
+	        a
+		b
+		e
+//push code from userA and merge at main
+//take a full by userB then confilct will arrise
+
+//when does confict arries
+conflict ocur while mergin two code (it can be either from pull or push) (confuse which to chose)
+	
+
+//resolve conflict
+	acceptCurrent, acceptIncomming, acceptboth changes
+//how to avoid conflict
+	1) if userA and userB are working in same file
+	first complete task by user A
+	then push the code by userA
+	pull the code by userB
+	Do the task
+        2)Do small number of task and make a merge request (if yo do large number of takes while resolving confilict we forget the task we have done)
+
+
+//make a new folder structor for project
+
+
+//day 17
+
+//Register need two api one for Store data and another for Verify email
+
+	register
+		email unique
+		field with password, isVerified(only verified email can logged in our system), role, isdeactive
+		hash password
+		send mail to verify email
+			first by using id
+			 	/email/verify/:id
+			second by token (because we can expire token)(expirying token means we can not verify after certain minutes)
+					Dont teach by using token schema.
+				/email/verify?token:token
+
+	verify Email make different api
+			pass the token as query
+			verify token and extract id
+			
+
+sdta user with id and make isVerified  as true
+
+
+
+Token database
+export const tokenSchema = Schema({
+  token: {
+    type: String,
+    required: [true, "Please enter your token"],
+    trim: true,
+  },
+  type: {
+    type: String,
+    enum: [
+      tokenTypes.ACCESS,
+      tokenTypes.RESET_PASSWORD,
+      tokenTypes.VERIFY_PASSWORD,
+    ],
+    default: tokenTypes.ACCESS,
+    required: true,
+  },
+  expiration: {
+    type: Date,
+    required: true,
+  },
+});
+
+
+          login
+	   email, password
+	   check if email exist  =>if not throw error  =>"Please enter valid email or password." with 401
+	  	 if email exist check if verified  =>if not throw error  =>"Please enter valid email or password." with 401
+ 		 if email exist check if verified  =>if not throw error  =>"Please enter valid email or password." with 401
+		 	if verified comparePassword(password, user.password)=>if not throw error  =>"Please enter valid email or password." with 401
+		
+			if all matches
+				let infoObj = { userId: user._id, role: user.role };
+      				let token = await generateToken(infoObj, secretKey, expiryIn);
+					when you generate token always try to store token collection (explain it later why)
+				 send token and login userInfo at successRespons 
+					=> note while sending userInfo dont pass password so user?._doc?.password
+
+
+	     my-profile
+			to get my-profile first you have to loged in
+			so first make isAuthenticated middleware
+			if token is valid then 
+			find the userDetails
+
+
+
+day 18
+
+	     isAuthenticated middleware
+			To be a verified token 
+				 it most be valid and it most be database
+			  let { authorization = "" } = req.headers;
+			   let arr = authorization.split(" ");
+  			 let token = arr[1] || "";
+                        let info = await verifyToken(token, secretKey);
+			let tok = await TokenData.findOne({ token: token });
+
+
+			if verified add 
+       req.token = {
+        token: token,
+        tokenId: tok._id,
+      };
+      req.info = info;
+
+
+
+			logout
+			remove that token from database
+
+			updateAdmin
+			 isValidToken
+			 delete body.password;
+    			delete body.email;
+
+
+	//updatepassword
+	//pass password from body and token form  headers
+	isAuthenticated
+	only updated password
+	logout (remove the token from database)
+
+
+
+//to forgot rpassword we need  two api
+
+       //forgot password
+          give email
+	  check if that email exist or not  if not throw error with 401 status code
+	  if email exist => send mail
+	  make token (with id and role)
+	  store to the database
+	  send email with token	
+			
+		
+	
+	  send mail with link of forntend
+	
+		
+//reset password
+//pass token from header , password form body
+//get token
+//check weather that token exist in db or not (why ?? because will will delete that token after its uses)
+//if exist
+	//check if token is valid or not
+	//if valid
+//update passwored
+//after update => logout
+
+
+
+
+//register
+	//register through token
+
+
+//authorization
+//authenticate
+//if role match then next 
+//other wise thrwo error you are not authorized
+
+
+//deactive user
+get token
+isAuthnticated
+get id and update with isDeactive true
+
+
+
+
+cors
+//cross origin resourse sharing
+//connect frontend and backend
+import cors from "cors";
+app.use(corse())
+
+if it is enable you can see (in frontend)
+at response headers
+Access-Control-Allow-Origin:*
+
+//always place cors at top so that all api can be access by the frontend
+
+
+
+
+// mongodb atlast
+
+
+
+mongodb atlast
+// it is a website
+// where you can create cluster (big database)
+// inside cluster you can create different sub database
+// it is used to store data at cloud
+
+
+//what we do
+// we create accout at mongodb atlast
+// sing in 
+// create cluster 
+	// every cluster has username and password
+// get the link of cluser	
+// paste the link of cluster to  our application
+
+
+
+//search monogodb atlast
+// sign in (if you are not yet register first sign up)
+// while sign up use google 
+
+
+
+//to create cluster
+// click to create
+
+//you will get many option but choose free
+name  the cluster (cluster is a database)
+and skip other part
+
+
+//at data services 
+//add username (any)
+and password (any) // copy the password it is needed
+and click to create user 
+
+ click to Add My Current IP Address  (if you do so your computer can access that database)
+you can add the ip of computer (which can access that database)
+
+// till now we maek one cluster
+// now to connect with tha cluster we need link
+
+
+
+//click to connect
+//click  to connect using mongoDB Compass
+
+
+//copy the link and insted of <password> use your password but dont include <>
+mongodb+srv://nitanthapa123:nitanthapa123@deerwalk.dvj9q6u.mongodb.net/
+
+//this is the clustur link
+add this link to your project mongodb+srv://nitanthapa123:nitanthapa123@deerwalk.dvj9q6u.mongodb.net/DW6    => here we add DW6 (it is the databse name)
+
+
+//mongodb compass
+// it is use to visualize the data of database or cluster
+//mongoDB is a GUI from which we can controll(CRUD) any database (either it is local or cloud)
+
+
+
+
+
+
+//open mongodb compass
+ and past that link and replace <password> with your password but dont write <>
+mongodb+srv://nitanthapa123:nitanthapa123@deerwalk.dvj9q6u.mongodb.net/            => no need to add /DW6
+
+
+
+//what if you forgot password
+//click to connect
+click to to connect using mongoDB compass
+//see , you will get password
+
+
+
+//how to visualize data of the cluster
+//first click to home which is at topt left
+// click to project0
+// click to brows collection
+
+
+
+
+Error
+1) <password>  => <nitanthapa123>   => dont use nitanthap123
+//just replace <password> by nitanthapa123
+
+
+2
+Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+
+
+//go to security
+// got to network access
+//click to ADD IP ADDRESS
+// You got two options 
+ADD CURRENT IP ADDRESS  AND ALLOW ACCESS FROM ANYWHER
+if you want to allow this clustor to your laptop only then select ADD CURRENT IP ADDRESS
+if you want to allow this clustor to  all laptop then select ALLOW ACCESS FROM ANYWHER  it add 0.0.0.0/0
+if you want to allow specific laptop to access that cluster the add ip of laptop to access list entry then  click to confirm
+(to get your ip address just search ip of my laptop on browser)
+// while adding no need to add ..../32 it is automatically added
+
+
+
+
+
+
+
+//*************************************************************************
+
+
+ 
+
+
+	
+		
+
+
+	
+
+
+
+
+
+		
+
+			
+
+
+
+				
+
+			
+
+
+			
+			
+		
+
+
+
+
+
+			
+	
+
+
+				
+	  
+		
+						
+		
+		
+	
+		
+		
+	login
+
+
+	logout
+	forgot password
+		forgot
+		reset
+
+
+
+			
+
+
+
+
+
+
+				
+
+
+
+	
+
+
+
+
+//implement the file in user
+		to add user you must give file path
+		and to get file path you must add file to server form that api
+
+
+
+
+
+
+
+
+
+
+	
+
+			
+			
+
+
+	
+
+
+
+
+//multer
+
+
+//nodemailer
+
+
+//connecting frontend and backend
+		cors =>cross origin resourse 
+
+
+.env configuration
+
+
+
+
+
+//interview question preparation 
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+			
+
+
+
+
+
+
+			
+				
+				
+				 
+
+
+
+	
+	
+
+                          
+				
+				
+
+
+		
+
+
+
+
+
+	
+
+
+//get product all reviews
+//get preoduct review  with good comment
+//delete reviews if the product is delete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+  req.files.map((value,i)=>{
+let link =`localhost:8000/value.filename`
+
+return link
+
+
+
+}
+
+
+)
+
+
+
+
+//simple registe
+//add data
+//hash password and save password to db
+	=> fullName
+	=> email
+	=> password
+	=> role
+
+
+
+
+
+
+
+//login
+//compare  the password
+//if password match  
+		=> generate token
+		=> send that token to response
+//if not match then send error
+
+
+
+//my profile
+// verifify token
+//if token is valid
+		=> show my profile
+		=> dont show my profile
+
+
+
+
+
+find({})
+findById(id)
+findOne({email:"nitanthapa425@gmail.com"})
+
+
+
+
+
+
+
+
+
+
+//check 
+"my name is"=>"MYN NAMEN ISN"
+
+
+
+              split(" ")                              map()                          join(" ")
+"my name is" =>=>=>   ["my","name","is]        = => => => ["MYN","NAMEN","ISN"] => => => "MYN NAMEN ISN"
+
+
+
+
+
+//7
+
+
+//Handle form 2
+// Router 2
+Local storagr ...... 1
+Make custum hook 1
+useRef    1
+useCallback useMemo 1
+
+useReducer 
+useContext  1
+use Context has mainly three parts
+	making Context  
+		export let Context1= createContext();
+	providing context 
+		   <Context1.Provider
+       			 value={{ token: token, setToken: setToken }}
+      			>
+        			<ReactRouter></ReactRouter>
+      		</Context1.Provider>
+       using Context
+		let global = useContext(Context1)
+
+       point to remener
+		always add state variable inside context so that we could change context varaiable
+		
+
+
+
+
+
+For login using useContext
+while getting token
+  add token to useContext from localstorage
+  if other component needs token
+  get token form useContext rater than localStorage (for page refresh purpose)
+while change token
+  change to localStorage
+  change to useContext
+
+
+
+
+
+
+
+
+//******************************************************************************************************
+// A page will render if the extra state variable changes
+const LearnUseState10 = () => {
+  let [count, setCount] = useState(0);
+  console.log(count);
+  return (
+    <div>
+      count is {count}
+      <br></br>
+      <button
+        onClick={() => {
+          setCount(1); //0+1 =1
+          setCount(0); //0+1 =1
+// note though the value is 0 page will render because the extra memory value is changed
+        }}
+      >
+        Increment1
+      </button>
+      {/* <button
+        onClick={() => {
+          setCount(() => {
+            return count + 1;
+          });
+          setCount(() => {
+            return count + 1;
+          });
+        }}
+      >
+        Increment
+      </button> */}
+    </div>
+  );
+};
+
+export default LearnUseState10;
+
+
+
+
+//joi validation
+
+**********
+//make schema
+const randomSchema = Joi.object()
+  .keys({
+    name: Joi.string(),
+  })
+
+  .unknown(true);
+
+//validate schema
+schema.validate(req.body)
+
+const validation = (schema) => {
+  return (req, res, next) => {
+    const { error } = schema.validate(req.body);
+    // console.log(req.body)
+    // const { error } = schema.validate(req.body, { abortEarly: false }); //give all error simultaneously//but it is not good approach
+
+    if (!error) {
+      next();
+    } else {
+      const { details } = error;
+      console.log(details);
+      const message = details.map((value, i) => value.message).join(",");
+      //   let err = new Error(message);
+      //   err.statusCode = 422;
+      //   throw err;
+      res.status(422).json({
+        success: false,
+        message: message,
+      });
+    }
+  };
+};
+export default validation;
+
+
+
+//
+validate
+//string
+//number
+//boolean
+//object
+//array of string
+//array of object
+
+
+// string
+// required
+//min
+//max
+
+//number
+//required
+//min
+//max
+
+
+//custum error
+
+//custum error with regex
+
+//when
+
+// throw custom message 
+
+
+
+
+
+//for string, number, boolean use
+.string() //only string is allowed but it does not allwo empty string
+.boolean() //only true or false is allowed.
+.number() "26" and 26  both are number   =>it only see value
+.object().keys({
+name:Joi.string(),
+...
+})
+.array().items(Joi.string().required())
+
+
+
+.required() // it means you must send the field (field may be either empty or any ie it only talk about the field , it does not talk about field value)
+string().min(2)  //minimum length
+string().max(10) // maximum length
+string().min(2) // for number it is min value
+string().max(10) // for number it is max value
+
+
+//object
+.object()
+.keys({....})
+.unknown(false)//unknown false means only the field in validation
+
+
+
+
+//generate custom message
+//how to search at chat gpt
+at joi throw custom message for valid
+.messages({
+
+"boolean.base":"isMarried must be a valid boolean" ,
+
+"number.base":"field must be number" ,
+"number.min":"....",
+"number.max":"....",
+
+"string.base":"field must be string",
+"string.min": "name must be at least 2 character long.",
+"string.max":"name must be at most 2 character long."
+
+"any.required":"name is required",
+"any.only": "Gender must be either male or female or other",
+}
+)
+
+
+//throw custom error
+	 .custom((value, msg) => {
+        if (value > 18) {
+          return true;
+        } else {
+          return msg.message("age must be greater than 18");
+        }
+      })
+
+Joi.when("isMarried", {
+      is: true,
+      then: Joi.string().required().messages({
+        "any.required": "spouseName is required.",
+      }),
+      otherwise: Joi.string(),
+    })
+
+
+
+
+
+//validate
+       
+	only age greater than 18 are allow ot create
+	make spaouseName required if isMarried is true
+	make email validation with regex
+	make password validation with 
+		at least one uppercase  ,one lowercase ,one number, one symbol , min 5 character and max 15 character long
+
+
+
+
+//hit api
+//*******
+//this api blongs to api for paractice
+
+
+//
+/contacts  => read all contacts
+/contact/:id => read contact details
+/contact/create => create contacts
+/contact/update/:id => update contacts
+
+
+
+
+************************CONTACT
+1) api to post data
+url  : `http://localhost:8000/api/v1/contacts`
+method : `POST`
+data :{
+    fullName:"nitan",
+    address:"gagalphedi",
+    phoneNumber:9849468999,
+    email:"nitanthapa425@gmail.com"
+
+}
+
+2) api to get data
+url  : `http://localhost:8000/api/v1/contacts`
+methode : `GET`
+
+3) api to delete data
+url  : `http://localhost:8000/api/v1/contacts/${id}`
+method : `DELETE`
+
+
+4) api to get details
+url  : `http://localhost:8000/api/v1/contacts/${id}`
+method : `PATCH`
+
+
+5) api to update data
+url  : `http://localhost:8000/api/v1/contacts/${id}`
+method : `PATCH`
+data :{
+    fullName:"nitan",
+    address:"gagalphedi",
+    phoneNumber:9849468999,
+    email:"nitanthapa425@gmail.com"
+
+}
+
+
+
+
+
+*************************HOUSES
+1) api to post data
+url  : `http://localhost:8000/api/v1/houses`
+methode : `POST`
+data:{
+    address: "gagalphedi",
+    bedrooms: 4,
+    bathrooms: 3,
+    price: 3000,
+    hasGarden: true,
+  }
+
+2) api to get data
+url  : `http://localhost:8000/api/v1/houses`
+method : `GET`
+
+
+
+3) api to delete data
+url  : `http://localhost:8000/api/v1/houses/${id}`
+method = `DELETE`
+
+
+4) api to get details
+url  = `http://localhost:8000/api/v1/houses/${id}`
+method = `GET`
+
+5) api to update data
+url  = `http://localhost:8000/api/v1/houses/${id}`
+method = `PATCH`
+data:{
+    address: "gagalphedi",
+    bedrooms: 4,
+    bathrooms: 3,
+    price: 3000,
+    hasGarden: true,
+  }
+
+
+
+
+
+*************************Blog
+//use _id as 64f9dcd0be8b466d34cbf9d2
+1) api to post data
+url  : `http://localhost:8000/api/v1/blogs`
+methode : `POST`
+data={
+    title:"blg1",
+description:"des..."
+  }
+
+2) api to get data
+url  : `http://localhost:8000/api/v1/blogs`
+method : `GET`
+
+
+
+3) api to delete data
+url  : `http://localhost:8000/api/v1/blogs/${_id}`
+method = `DELETE`
+
+
+4) api to get details
+url  = `http://localhost:8000/api/v1/blogs/${_id}`
+method = `GET`
+
+5) api to update data
+url  = `http://localhost:8000/api/v1/blogs/${_id}`
+method = `PATCH`
+data={
+    title:"blg1",
+    description:"des..."
+  }
+
+
+
+************************Address
+//use _id as 64f9e0d455ea91c91925411d
+1) api to post data
+url  : `http://localhost:8000/api/v1/address`
+method : `POST`
+data = {
+  label: "temporary",
+  country: "nepal",
+  province: 3,
+  municipality: "kageshwori",
+  wardNo: 1,
+  district: "kathmandu",
+  exactLocation: "gagalphedi",
+};
+
+
+2) api to get data
+url  : `http://localhost:8000/api/v1/address`
+method : `GET`
+
+
+
+3) api to delete data
+url  : `http://localhost:8000/api/v1/address/${_id}`
+method : `DELETE`
+
+
+4) api to get details
+url  : `http://localhost:8000/api/v1/address/${_id}`
+method : `GET`
+
+5) api to update data
+url  : `http://localhost:8000/api/v1/address/${_id}`
+method : `PATCH`
+data = {
+  label: "temporary",
+  country: "nepal",
+  province: 3,
+  municipality: "kageshwori",
+  wardNo: 1,
+  district: "kathmandu",
+  exactLocation: "gagalphedi",
+};
+
+
+
+node Error
+"Cast to ObjectId failed for value \"my-profile\" (type string) at path \"_id\" for model \"User\""  (it means  you try to find User with id "my-profile")
+
+
+
+
+
+//Deployment(hosting)
+render
+	Backend(express) 
+		New =>
+			Web Service => (change only the name it will work)
+				Build and deploy from a Git repository=>
+					choose project(connect)=>
+						Name=>yourProjectName(any)
+						Reasion =>no need to change
+						Branch = main (it is the main branch to be hosted)(no need to change)
+						Root Director =no need to write
+						Runtime = Node(no need to change)
+						Build command= npm install
+						start Command= node index.js  (it must be the main file) (if main file is app use app.js)
+						Choose Instance Type = Free
+						Environment variable
+							if you have .env variable add .env variable
+						Click to Create Web Service (it will automatically host your project to render
+		Points to remember
+			dont use localhost mogodb (mongodb://0.0.0.0:27017/dw10)
+			use atlast url mongodb+srv://nitanthapa425:Kusum425@cluster0.x95velr.mongodb.net/projectName
+			when you change environment it takes time for deployment
+
+	Frontend(react)
+		New =>
+			Static Site=>(change only the name it will work)
+					choose project(connect)=>
+						Name=>yourProjectName(any)
+						Branch = main (it is the main branch to be hosted)(no need to change)
+						Root Director =no need to write
+						Build command= npm run build (no need to change)
+						Publish directory = build (no need to change)
+						Environment variable
+							if you have .env variable add .env variable
+						Click to Create Static site (it will automatically host your project to render
+
+
+
+*****eslint setup******
+
+
+npm i -D eslint    (always use -D (not -d) for dev dependency)
+npx eslint --init
+    it will give eslint boiler plate 
+
+
+To run eslint
+npx eslint .
+
+
+To fix eslint issues use
+npm eslint --fix
+npx eslint --fix .
+
+
+at package json add the following
+ "scripts": {
+    "lint-fix":"eslint --fix ./src/*.js",
+    "lint":"eslint ./src/*.js"
+  }
+
+here *.js means all .js file
+
+//extension in vscode => eslint
+
+
+
+*****eslint setup******
+
+
+
+****husky setup*****
+
+
+husky setup
+npm install -D husky
+npx husky init
+    it will give .husky folder
+        add command (npx run lint) in precommit
+
+
+For react
+  use airbin linting rules (you junst need to add aibin plugin and install npm i eslint-config-airbnb)
+
+
+
+
+****husky setup*****
+		
+//theory
+husky and eslint
+eslint means our code must follow certain rules
+eg should not have unused variable etc
+instal ESLint extension
+npm i eslint --save-dev 
+npx exlint --init  => it will generate .eslintrc.js file
+add in package js
+ "script":{
+"eslint":"npx eslint ."
+
+}
+
+//by pass eslint
+use quick fix
+you can disable eslint for a single line or 
+disable for whole file
+
+
+you can run eslint by using command npm run eslint
+
+
+
+
+npm install husky --save-dev
+npx husky install => generate file  
+in husky make pre-commit file and add (this code does when you commit it will run eslin
+#!/bin/sh
+npm run eslint
+
+
+
+//learn vs code
+copy paste
+	select and paste
+	place cursor at any point , press ctr+c then paste
+	place cursor at any point, alt+shift+down
+	do ctr+x (it will remove that line and copy that line)
+
+select a word
+	double click
+	
+
+To toggle termina
+	ctr+`
+
+To toggle file panel
+	ctr+B
+
+write simultaneously
+	place a cursor, press alt, again place a cursor at different point=> then write
+
+
+replace text
+	using ctr+ D
+	using ctr+F
+		replace one by one
+		replace all
+
+undo and redo
+	ctr+z (undo)
+	ctr+y (redon) form mack command +shift+z
+	it is recommend not do close vscode after ctr+z (if  you need other code later)
+
+
+zoom in in and zoom out
+	ctr and + (zoom in )
+	ctr and - (zoom out)
+
+file rename
+	f2  for mac use enter
+
+file copy paste
+	place pointer art file then copy paste
+
+
+
+quit running program
+	ctr+c
+
+
+To move code
+	alt+ up
+	alt +down
+
+To find perticular file
+	ctr+p
+
+To close current tab
+	ctr+w
+
+To opern resenlty close tap
+	ctr+shift+t
+
+
+To go specific line
+	ctr+g
+
+For multiple comment
+	alt+shift+a
+
+to switch tab
+	ctr +tab  (press tab)
+
+Global search
+	finding specific keyword in all file
+
+
+
+Different cases
+fileName =>camelcase  (js)
+FileName => pascalcase
+file-name => kababcase (css)
+file_name => snakecase
+FILE_NAME => uppercase or(screaming snake case) (.env)
+filename=> flate case
+
+
+
+
+
+1part
+// push your code to gitlab
+	make a empty repository
+	link repository to you code
+		git init   =>in you root directory of you local system
+		git remote add origin https://gitlab.com/nitanthapa425/dw14express.git (this code is copy from gitlab)
+
+	push your code to the repository
+	1 part
+		git add .
+		git commit -m "my express code"
+		git push origin BranchName
+	2 part 2
+		click in big link
+		click to merge(twice)
+	commit message
+		commit message must be instructive
+	.gitignore
+		add file or folder name (which you dont want to push)
+
+how to see your project in gitlab
+	try to see commits
+		
+		
+	
+
+
+// pull your code from gitlab
+1 pull
+	git clone link
+from 2.... pull
+	git pull origin main
+
+
+Branches
+it the folder version
+when to make branch
+	when you need to add feature
+what happen when branch is made
+	all code codes get copied
+
+
+How to make branches
+git checkout -b branchName
+
+howt to switch branches
+git checkout branchName
+
+how to see branches
+git branch
+
+
+Do git add . commit ( save)
+before push
+before pull
+before making branches
+befor switching branches
+
+
+To avoid confilct
+take pull before work
+do work
+push code
+
+
+
+Do not work on main branch (gali khanchau feri)
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+				
+
+						
+
+
+
+		
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+		
+
+	    
+	
